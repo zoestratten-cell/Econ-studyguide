@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>IB Economics — Complete Final Exam Study Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg: #fafaf8;
+    --surface: #ffffff;
+    --surface2: #f5f4f0;
+    --border: #e8e4dd;
+    --border-soft: #ede9e2;
+    --text: #1a1916;
+    --text-secondary: #4a4740;
+    --muted: #8c8880;
+    /* pastel accent palette */
+    --blue: #4a7fa5;
+    --blue-dim: #e8f1f8;
+    --blue-bright: #3a6a8c;
+    --red: #b85c5c;
+    --red-dim: #faeaea;
+    --green: #4a9068;
+    --green-dim: #e8f5ee;
+    --amber: #a07830;
+    --amber-dim: #fdf3e3;
+    --purple: #7060a8;
+    --purple-dim: #f0edf8;
+    --teal: #3a8c80;
+    --teal-dim: #e6f4f2;
+    --coral: #b86848;
+    --coral-dim: #faeee8;
+    --rose: #c06070;
+    --rose-dim: #fceef1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    padding: 0;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(160deg, #fdf8f3 0%, #f0ecff 50%, #e8f5f0 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 4rem 2rem 3rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; left: 50%; transform: translateX(-50%);
+    width: 700px; height: 300px;
+    background: radial-gradient(ellipse, rgba(160,130,220,0.1) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; right: 10%;
+    width: 400px; height: 200px;
+    background: radial-gradient(ellipse, rgba(60,150,120,0.08) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.9rem;
+    color: #1a1916;
+    line-height: 1.18;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+  .hero h1 em { color: var(--purple); font-style: italic; font-weight: 400; }
+  .hero p { color: var(--muted); font-size: 14px; margin-bottom: 1.8rem; letter-spacing: 0.01em; }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .pill {
+    background: rgba(255,255,255,0.75);
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 5px 16px;
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 500;
+    backdrop-filter: blur(4px);
+  }
+
+  /* TOC */
+  .toc {
+    background: rgba(255,255,255,0.92);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+  }
+  .toc-inner { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
+  .toc-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-right: 8px; }
+  .toc a {
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 3px 0;
+    border-bottom: 1.5px solid transparent;
+    transition: color 0.15s, border-color 0.15s;
+    white-space: nowrap;
+    font-weight: 500;
+  }
+  .toc a:hover { color: var(--purple); border-color: var(--purple); }
+
+  /* MAIN */
+  .main { max-width: 900px; margin: 0 auto; padding: 3rem 2rem 6rem; }
+
+  /* UNIT HEADING */
+  .unit-header {
+    margin: 4.5rem 0 1.5rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .unit-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    background: var(--blue-dim);
+    color: var(--blue-bright);
+    padding: 5px 12px;
+    border-radius: 6px;
+    white-space: nowrap;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    border: 1px solid rgba(74,127,165,0.2);
+  }
+  .unit-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.75rem;
+    color: var(--text);
+    font-weight: 600;
+  }
+  .unit-header.red .unit-num { background: var(--red-dim); color: var(--red); border-color: rgba(184,92,92,0.2); }
+  .unit-header.green .unit-num { background: var(--green-dim); color: var(--green); border-color: rgba(74,144,104,0.2); }
+  .unit-header.amber .unit-num { background: var(--amber-dim); color: var(--amber); border-color: rgba(160,120,48,0.2); }
+  .unit-header.purple .unit-num { background: var(--purple-dim); color: var(--purple); border-color: rgba(112,96,168,0.2); }
+  .unit-header.teal .unit-num { background: var(--teal-dim); color: var(--teal); border-color: rgba(58,140,128,0.2); }
+  .unit-header.coral .unit-num { background: var(--coral-dim); color: var(--coral); border-color: rgba(184,104,72,0.2); }
+
+  /* default unit header color labels */
+  .unit-header:not([class*=" "]) .unit-num { background: var(--blue-dim); color: var(--blue-bright); }
+
+  /* SECTION HEADING */
+  h3 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    color: var(--blue-bright);
+    margin: 2rem 0 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 11px;
+  }
+  h3.red { color: var(--red); }
+  h3.green { color: var(--green); }
+  h3.amber { color: var(--amber); }
+  h3.purple { color: var(--purple); }
+  h3.teal { color: var(--teal); }
+
+  h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 1.3rem 0 0.35rem;
+  }
+
+  p { color: var(--text-secondary); margin-bottom: 0.65rem; }
+  strong { color: var(--text); font-weight: 600; }
+  em { font-style: italic; color: var(--text-secondary); }
+
+  ul, ol { padding-left: 1.4rem; margin-bottom: 0.8rem; }
+  li { color: var(--text-secondary); margin-bottom: 0.35rem; }
+  li strong { color: var(--text); }
+
+  /* FORMULA */
+  .formula {
+    background: var(--blue-dim);
+    border-left: 3px solid var(--blue);
+    border-radius: 0 8px 8px 0;
+    padding: 14px 20px;
+    margin: 1rem 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--blue-bright);
+    line-height: 1.7;
+  }
+  .formula.red { background: var(--red-dim); border-color: var(--red); color: var(--red); }
+  .formula.green { background: var(--green-dim); border-color: var(--green); color: var(--green); }
+  .formula.amber { background: var(--amber-dim); border-color: var(--amber); color: var(--amber); }
+
+  /* CALLOUT BOXES */
+  .box {
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 1.3rem 0;
+    border: 1px solid;
+  }
+  .box.exam {
+    background: var(--amber-dim);
+    border-color: rgba(160,120,48,0.25);
+  }
+  .box.exam .box-label { color: var(--amber); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 6px; }
+  .box.exam p, .box.exam li { color: #7a5a20; }
+  .box.exam strong { color: #5a4010; }
+  .box.world {
+    background: var(--teal-dim);
+    border-color: rgba(58,140,128,0.25);
+  }
+  .box.world .box-label { color: var(--teal); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 6px; }
+  .box.world p, .box.world li { color: #2a6860; }
+  .box.world strong { color: #1a4840; }
+  .box.key {
+    background: var(--purple-dim);
+    border-color: rgba(112,96,168,0.2);
+  }
+  .box.key .box-label { color: var(--purple); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 6px; }
+  .box.key p, .box.key li { color: #504080; }
+  .box.key strong { color: #352a60; }
+
+  /* GRAPH SVGs */
+  .graph-wrap {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 20px 16px;
+    margin: 1.3rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .graph-wrap .graph-title {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    align-self: flex-start;
+  }
+  .graph-row { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+  .graph-row .graph-wrap { flex: 1; min-width: 260px; }
+
+  /* GRID */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+  .three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+  .mini-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+  }
+  .mini-card h4 { font-size: 14px; margin-bottom: 6px; }
+  .mini-card ul { margin-bottom: 0; }
+  .mini-card li { font-size: 13px; }
+
+  /* TABLE */
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 13.5px; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); }
+  th {
+    background: var(--surface2);
+    color: var(--muted);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 11px 14px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+  }
+  td { padding: 10px 14px; border-bottom: 1px solid var(--border-soft); color: var(--text-secondary); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: var(--surface2); }
+
+  /* DIVIDER */
+  .divider { height: 1px; background: var(--border); margin: 2.5rem 0; }
+
+  /* BADGE */
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 99px;
+    margin: 0 3px 3px 0;
+  }
+  .badge.blue { background: var(--blue-dim); color: var(--blue-bright); }
+  .badge.red { background: var(--red-dim); color: var(--red); }
+  .badge.green { background: var(--green-dim); color: var(--green); }
+  .badge.amber { background: var(--amber-dim); color: var(--amber); }
+  .badge.purple { background: var(--purple-dim); color: var(--purple); }
+  .badge.teal { background: var(--teal-dim); color: var(--teal); }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 2.1rem; }
+    .two-col, .three-col { grid-template-columns: 1fr; }
+    .main { padding: 2rem 1rem 5rem; }
+    .toc { padding: 0.8rem 1rem; }
+    .unit-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>IB Economics<br/><em>Complete Final Exam Study Guide</em></h1>
+  <p>Paper 1 (15 marks) · Paper 3 (35 marks) · All Units · All Graphs · All Calculations</p>
+  <div class="hero-pills">
+    <span class="pill">Unit 1 — PPC</span>
+    <span class="pill">Unit 2 — Microeconomics</span>
+    <span class="pill">Unit 3 — Macroeconomics</span>
+    <span class="pill">All Calculations</span>
+    <span class="pill">All Diagrams</span>
+    <span class="pill">Real World Examples</span>
+    <span class="pill">Paper 1 Essay Tips</span>
+  </div>
+</div>
+
+<nav class="toc">
+  <div class="toc-inner">
+    <span class="toc-label">Jump to →</span>
+    <a href="#ppc">PPC</a>
+    <a href="#sd">Supply & Demand</a>
+    <a href="#surplus">Surplus & Efficiency</a>
+    <a href="#controls">Price Controls</a>
+    <a href="#externalities">Externalities</a>
+    <a href="#common-pool">Common Pool</a>
+    <a href="#market-power">Market Power</a>
+    <a href="#monopoly">Monopoly</a>
+    <a href="#moncomp">Monopolistic Comp</a>
+    <a href="#oligopoly">Oligopoly</a>
+    <a href="#unemployment">Unemployment</a>
+    <a href="#inflation">Inflation & CPI</a>
+    <a href="#phillips">Phillips Curve</a>
+    <a href="#calcs">All Calcs</a>
+  </div>
+</nav>
+
+<div class="main">
+
+<!-- ============================================================ -->
+<!-- UNIT 1 — PPC -->
+<!-- ============================================================ -->
+<div id="ppc" class="unit-header">
+  <span class="unit-num">UNIT 1.3</span>
+  <h2>Production Possibilities Curve</h2>
+</div>
+
+<p>The <strong>Production Possibilities Curve (PPC)</strong> is a model that shows all possible combinations of two goods or services that an economy can produce when all its resources are being used <em>fully and efficiently</em>. It's a fundamental IB diagram that illustrates scarcity, opportunity cost, efficiency, and economic growth.</p>
+
+<h3>The Core Diagram</h3>
+<div class="graph-wrap">
+  <div class="graph-title">Production Possibilities Curve — Full Diagram</div>
+  <svg viewBox="0 0 500 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <!-- Axes -->
+    <line x1="60" y1="30" x2="60" y2="310" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="60" y1="310" x2="450" y2="310" stroke="#c8c4bc" stroke-width="1.5"/>
+    <!-- Arrow tips -->
+    <polygon points="60,24 56,36 64,36" fill="#9a9590"/>
+    <polygon points="456,310 444,306 444,314" fill="#9a9590"/>
+    <!-- PPC curve (concave) -->
+    <path d="M 60 50 C 150 70, 280 160, 420 310" fill="none" stroke="#3a6a9a" stroke-width="2.5"/>
+    <!-- Axis labels -->
+    <text x="30" y="180" font-size="13" fill="#9a9590" text-anchor="middle" transform="rotate(-90,30,180)" font-family="Inter, sans-serif">Good Y (e.g. Capital Goods)</text>
+    <text x="255" y="335" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Good X (e.g. Consumer Goods)</text>
+    <!-- Points -->
+    <!-- A - efficient on curve -->
+    <circle cx="165" cy="105" r="6" fill="#3a6a9a"/>
+    <text x="178" y="100" font-size="12" fill="#3a6a8c" font-family="Inter, sans-serif" font-weight="600">A — Productively Efficient</text>
+    <text x="178" y="115" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif">On the curve = full resource use</text>
+    <!-- B - efficient on curve -->
+    <circle cx="275" cy="195" r="6" fill="#3a6a9a"/>
+    <text x="288" y="192" font-size="12" fill="#3a6a8c" font-family="Inter, sans-serif" font-weight="600">B — Also Efficient</text>
+    <text x="288" y="207" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif">Different combination, same efficiency</text>
+    <!-- C - inefficient -->
+    <circle cx="155" cy="230" r="6" fill="#3a8858"/>
+    <text x="168" y="227" font-size="12" fill="#3a8858" font-family="Inter, sans-serif" font-weight="600">C — Inefficient (inside curve)</text>
+    <text x="168" y="242" font-size="11" fill="#2a7850" font-family="Inter, sans-serif">Unemployed/underused resources</text>
+    <!-- D - unattainable -->
+    <circle cx="120" cy="60" r="6" fill="#b84848"/>
+    <text x="133" y="57" font-size="12" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">D — Unattainable (outside curve)</text>
+    <text x="133" y="72" font-size="11" fill="#b05050" font-family="Inter, sans-serif">Beyond current capacity</text>
+    <!-- Opportunity cost arrow -->
+    <line x1="165" y1="105" x2="275" y2="195" stroke="#9a7020" stroke-width="1.5" stroke-dasharray="6,3"/>
+    <text x="205" y="145" font-size="11" fill="#9a7020" font-family="Inter, sans-serif" transform="rotate(40,205,145)">Opportunity Cost</text>
+    <!-- PPC label -->
+    <text x="390" y="275" font-size="13" fill="#3a6a8c" font-weight="600" font-family="Inter, sans-serif">PPC</text>
+  </svg>
+</div>
+
+<h3>Key Concepts in Detail</h3>
+
+<h4>Scarcity</h4>
+<p>The PPC exists <em>because</em> of scarcity — resources (land, labour, capital, enterprise) are finite. You cannot produce unlimited amounts of everything. The curve represents the boundary of what's possible.</p>
+
+<h4>Opportunity Cost</h4>
+<p>Moving along the PPC from one point to another means producing more of one good and less of another. The amount of the good you give up is the opportunity cost. Because the PPC is <strong>concave (bowed outward)</strong>, opportunity cost <em>increases</em> as you produce more of one good — this is the <strong>Law of Increasing Opportunity Costs</strong>. Resources are not perfectly adaptable between uses (e.g., a doctor cannot instantly become a farmer).</p>
+
+<h4>Efficiency</h4>
+<ul>
+  <li><strong>Productive efficiency</strong> = producing on the PPC (points A or B). Resources are fully used and no waste occurs.</li>
+  <li><strong>Allocative efficiency</strong> = producing at the combination most desired by society. This is a specific point ON the PPC — not all points on the curve are allocatively efficient, just productively efficient.</li>
+</ul>
+
+<h4>PPC Shifts — Economic Growth</h4>
+<div class="graph-row">
+  <div class="graph-wrap">
+    <div class="graph-title">Outward Shift — Economic Growth</div>
+    <svg viewBox="0 0 280 230" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="200" stroke="#c8c4bc" stroke-width="1.5"/>
+      <line x1="40" y1="200" x2="260" y2="200" stroke="#c8c4bc" stroke-width="1.5"/>
+      <path d="M 40 40 C 100 55, 180 120, 250 200" fill="none" stroke="#444" stroke-width="2" stroke-dasharray="5,3"/>
+      <path d="M 40 25 C 110 42, 195 110, 250 185" fill="none" stroke="#3a8858" stroke-width="2.5"/>
+      <text x="252" y="183" font-size="11" fill="#3a8858" font-family="Inter, sans-serif" font-weight="600">PPC₂</text>
+      <text x="252" y="200" font-size="11" fill="#9a9590" font-family="Inter, sans-serif">PPC₁</text>
+      <text x="150" y="80" font-size="11" fill="#3a8858" font-family="Inter, sans-serif">Outward → Growth</text>
+      <text x="30" y="110" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,30,110)">Good Y</text>
+      <text x="150" y="218" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Good X</text>
+    </svg>
+  </div>
+  <div class="graph-wrap">
+    <div class="graph-title">Inward Shift — Economic Decline</div>
+    <svg viewBox="0 0 280 230" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="200" stroke="#c8c4bc" stroke-width="1.5"/>
+      <line x1="40" y1="200" x2="260" y2="200" stroke="#c8c4bc" stroke-width="1.5"/>
+      <path d="M 40 40 C 100 55, 180 120, 250 200" fill="none" stroke="#444" stroke-width="2" stroke-dasharray="5,3"/>
+      <path d="M 40 60 C 95 72, 165 133, 235 200" fill="none" stroke="#b84848" stroke-width="2.5"/>
+      <text x="237" y="200" font-size="11" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">PPC₂</text>
+      <text x="252" y="200" font-size="11" fill="#9a9590" font-family="Inter, sans-serif">PPC₁</text>
+      <text x="155" y="115" font-size="11" fill="#b84848" font-family="Inter, sans-serif">Inward → Decline</text>
+      <text x="30" y="110" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,30,110)">Good Y</text>
+      <text x="150" y="218" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Good X</text>
+    </svg>
+  </div>
+</div>
+
+<table>
+  <tr><th>Outward PPC Shift (Growth)</th><th>Inward PPC Shift (Decline)</th></tr>
+  <tr><td>Improved technology</td><td>Natural disaster, war</td></tr>
+  <tr><td>Discovery of new resources (oil, minerals)</td><td>Depletion of natural resources</td></tr>
+  <tr><td>Better education / improved labour productivity</td><td>Emigration of skilled workers (brain drain)</td></tr>
+  <tr><td>Investment in capital goods</td><td>Capital destruction</td></tr>
+  <tr><td>Immigration increases labour force</td><td>Disease reducing working population</td></tr>
+</table>
+
+<div class="box exam">
+  <div class="box-label">📝 Exam Technique — Paper 3</div>
+  <ul>
+    <li>Label axes with <em>specific goods</em> (e.g. "Capital Goods" and "Consumer Goods"), never just "Good A" and "Good B"</li>
+    <li>The curve must be <strong>concave (bowed outward)</strong> — a straight line = zero marks for shape</li>
+    <li>Show points clearly: label on-curve, inside-curve, outside-curve points with letters and explanations</li>
+    <li>For growth questions: draw PPC₁ then PPC₂ with an arrow and label each</li>
+  </ul>
+</div>
+
+<!-- ============================================================ -->
+<!-- SUPPLY AND DEMAND -->
+<!-- ============================================================ -->
+<div id="sd" class="unit-header green">
+  <span class="unit-num">UNITS 2.1–2.3</span>
+  <h2>Supply & Demand</h2>
+</div>
+
+<p>Supply and demand is the central model of microeconomics. It explains how prices and quantities are determined in competitive markets through the interaction of buyers and sellers.</p>
+
+<h3>The Law of Demand</h3>
+<p>As price rises, quantity demanded falls (and vice versa) — <em>ceteris paribus</em> (all else equal). This inverse relationship exists because of the substitution effect (consumers switch to cheaper alternatives) and the income effect (higher prices reduce purchasing power).</p>
+
+<h3>The Law of Supply</h3>
+<p>As price rises, quantity supplied rises (and vice versa). Higher prices make production more profitable, so firms produce more.</p>
+
+<h3>Market Equilibrium Diagram</h3>
+<div class="graph-wrap">
+  <div class="graph-title">Supply & Demand — Market Equilibrium</div>
+  <svg viewBox="0 0 500 340" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="55" y1="30" x2="55" y2="295" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="55" y1="295" x2="450" y2="295" stroke="#c8c4bc" stroke-width="1.5"/>
+    <polygon points="55,24 51,36 59,36" fill="#9a9590"/>
+    <polygon points="456,295 444,291 444,299" fill="#9a9590"/>
+    <!-- Supply -->
+    <line x1="80" y1="270" x2="400" y2="50" stroke="#b84848" stroke-width="2.5"/>
+    <text x="403" y="48" font-size="13" fill="#b84848" font-weight="600" font-family="Inter, sans-serif">S</text>
+    <!-- Demand -->
+    <line x1="80" y1="55" x2="400" y2="275" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="403" y="279" font-size="13" fill="#3a6a9a" font-weight="600" font-family="Inter, sans-serif">D</text>
+    <!-- Equilibrium -->
+    <circle cx="240" cy="162" r="7" fill="#3a8858"/>
+    <line x1="55" y1="162" x2="240" y2="162" stroke="#3a8858" stroke-width="1.2" stroke-dasharray="6,3"/>
+    <line x1="240" y1="162" x2="240" y2="295" stroke="#3a8858" stroke-width="1.2" stroke-dasharray="6,3"/>
+    <text x="42" y="166" font-size="12" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">P*</text>
+    <text x="240" y="310" font-size="12" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Q*</text>
+    <text x="255" y="155" font-size="11" fill="#3a8858" font-family="Inter, sans-serif">Equilibrium</text>
+    <!-- Axis labels -->
+    <text x="25" y="163" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,25,163)">Price (P)</text>
+    <text x="252" y="330" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity (Q)</text>
+  </svg>
+</div>
+
+<h3>Demand Shifters — PIRATES (Non-Price Determinants)</h3>
+<div class="two-col">
+  <div>
+    <ul>
+      <li><strong>P</strong>rice of related goods — if price of substitute rises, D for this good rises; if price of complement rises, D falls</li>
+      <li><strong>I</strong>ncome — for normal goods, higher income → higher D. For inferior goods, higher income → lower D</li>
+      <li><strong>R</strong>elated goods (substitutes & complements) — e.g. butter and margarine (substitutes); cars and petrol (complements)</li>
+      <li><strong>A</strong>dvertising / tastes and preferences — effective advertising increases D</li>
+    </ul>
+  </div>
+  <div>
+    <ul>
+      <li><strong>T</strong>axes and subsidies — indirect taxes increase price consumers pay, shifting D-related analysis</li>
+      <li><strong>E</strong>xpectations of future price — if consumers expect prices to rise, they buy now → D rises</li>
+      <li><strong>S</strong>ize and structure of population — more people = more demand; aging population may shift demand toward healthcare</li>
+    </ul>
+  </div>
+</div>
+
+<h3>Supply Shifters — CRIPES (Non-Price Determinants)</h3>
+<div class="two-col">
+  <div>
+    <ul>
+      <li><strong>C</strong>osts of production — higher wages, raw material costs shift S left (supply decreases)</li>
+      <li><strong>R</strong>elated goods in production — if price of a related good rises, firms may switch production to it</li>
+      <li><strong>I</strong>ndirect taxes and subsidies — taxes shift S left; subsidies shift S right</li>
+    </ul>
+  </div>
+  <div>
+    <ul>
+      <li><strong>P</strong>rices of factors of production — labour, land, capital costs</li>
+      <li><strong>E</strong>xpectations of producers — expected future price rises may reduce current supply (stockpile)</li>
+      <li><strong>S</strong>tate of technology — improvements in technology lower costs, shift S right</li>
+    </ul>
+  </div>
+</div>
+
+<h3>How to Show a Shift in the Diagram</h3>
+<div class="graph-row">
+  <div class="graph-wrap">
+    <div class="graph-title">Increase in Demand → D shifts RIGHT</div>
+    <svg viewBox="0 0 280 220" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="35" y1="20" x2="35" y2="195" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="35" y1="195" x2="255" y2="195" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="55" y1="175" x2="225" y2="35" stroke="#b84848" stroke-width="2"/>
+      <text x="228" y="33" font-size="11" fill="#b84848" font-family="Inter, sans-serif">S</text>
+      <line x1="35" y1="40" x2="205" y2="175" stroke="#3a6a9a" stroke-width="1.8" stroke-dasharray="5,3"/>
+      <text x="208" y="179" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif">D₁</text>
+      <line x1="80" y1="40" x2="245" y2="175" stroke="#3a6a9a" stroke-width="2.2"/>
+      <text x="248" y="179" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">D₂</text>
+      <text x="195" y="90" font-size="14" fill="#3a8858" font-family="Inter, sans-serif">→</text>
+      <line x1="35" y1="115" x2="150" y2="115" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <line x1="150" y1="115" x2="150" y2="195" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <line x1="35" y1="95" x2="180" y2="95" stroke="#3a8858" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <line x1="180" y1="95" x2="180" y2="195" stroke="#3a8858" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="20" y="118" font-size="10" fill="#a8a49e" text-anchor="middle" font-family="Inter, sans-serif">P₁</text>
+      <text x="20" y="98" font-size="10" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">P₂</text>
+      <text x="150" y="207" font-size="10" fill="#a8a49e" text-anchor="middle" font-family="Inter, sans-serif">Q₁</text>
+      <text x="180" y="207" font-size="10" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Q₂</text>
+    </svg>
+  </div>
+  <div class="graph-wrap">
+    <div class="graph-title">Decrease in Supply → S shifts LEFT</div>
+    <svg viewBox="0 0 280 220" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="35" y1="20" x2="35" y2="195" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="35" y1="195" x2="255" y2="195" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="55" y1="175" x2="225" y2="35" stroke="#a04040" stroke-width="1.8" stroke-dasharray="5,3"/>
+      <text x="228" y="33" font-size="11" fill="#b05050" font-family="Inter, sans-serif">S₁</text>
+      <line x1="35" y1="145" x2="190" y2="35" stroke="#b84848" stroke-width="2.2"/>
+      <text x="193" y="33" font-size="11" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">S₂</text>
+      <line x1="35" y1="40" x2="205" y2="175" stroke="#3a6a9a" stroke-width="2"/>
+      <text x="208" y="179" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif">D</text>
+      <text x="80" y="90" font-size="14" fill="#b84848" font-family="Inter, sans-serif">←</text>
+      <line x1="35" y1="115" x2="150" y2="115" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <line x1="150" y1="115" x2="150" y2="195" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <line x1="35" y1="90" x2="120" y2="90" stroke="#b84848" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <line x1="120" y1="90" x2="120" y2="195" stroke="#b84848" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <text x="20" y="118" font-size="10" fill="#a8a49e" text-anchor="middle" font-family="Inter, sans-serif">P₁</text>
+      <text x="20" y="93" font-size="10" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">P₂</text>
+      <text x="150" y="207" font-size="10" fill="#a8a49e" text-anchor="middle" font-family="Inter, sans-serif">Q₁</text>
+      <text x="120" y="207" font-size="10" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">Q₂</text>
+    </svg>
+  </div>
+</div>
+
+<div class="box key">
+  <div class="box-label">Movement Along vs. Shift of Curve</div>
+  <ul>
+    <li><strong>Movement ALONG the curve</strong> = caused ONLY by a change in the price of the good itself. Quantity supplied/demanded changes but the curve stays in place.</li>
+    <li><strong>SHIFT of the curve</strong> = caused by any NON-price factor (income, tastes, costs, etc.). The entire curve moves left or right.</li>
+  </ul>
+</div>
+
+<div class="box exam">
+  <div class="box-label">📝 Exam Technique</div>
+  <ul>
+    <li>Always label: Price (P) on y-axis, Quantity (Q) on x-axis, curves as S and D, equilibrium as P* and Q*</li>
+    <li>When a curve shifts: show old curve as dashed (D₁/S₁), new curve as solid (D₂/S₂)</li>
+    <li>Use dashed lines to show the new P* and Q* from the new intersection</li>
+    <li>Describe: "As income rises, demand for X increases. The demand curve shifts rightward from D₁ to D₂, causing price to rise from P₁ to P₂ and quantity to increase from Q₁ to Q₂."</li>
+  </ul>
+</div>
+
+<!-- ============================================================ -->
+<!-- SURPLUS AND EFFICIENCY -->
+<!-- ============================================================ -->
+<div id="surplus" class="unit-header amber">
+  <span class="unit-num">UNIT 2.5</span>
+  <h2>Consumer & Producer Surplus + Allocative Efficiency</h2>
+</div>
+
+<h3>Consumer Surplus (CS)</h3>
+<p>Consumer surplus is the difference between the <em>maximum price consumers are willing to pay</em> for a good and the <em>actual price they pay</em>. It represents the net benefit consumers gain from market transactions. In a diagram, it is the area <strong>above the price line and below the demand curve</strong>.</p>
+
+<h3>Producer Surplus (PS)</h3>
+<p>Producer surplus is the difference between the <em>actual price producers receive</em> and the <em>minimum price they would have accepted</em> (their marginal cost). It represents the net benefit producers gain. In a diagram, it is the area <strong>below the price line and above the supply curve</strong>.</p>
+
+<h3>Total Welfare (Social Surplus)</h3>
+<p>Total welfare = CS + PS. This is maximised at the free market equilibrium (P*, Q*). Any deviation from this equilibrium (due to price controls, taxes, monopoly) reduces total welfare — this loss is called <strong>deadweight loss (DWL)</strong>.</p>
+
+<div class="graph-wrap">
+  <div class="graph-title">Consumer Surplus, Producer Surplus & Deadweight Loss</div>
+  <svg viewBox="0 0 520 350" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="55" y1="25" x2="55" y2="300" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="55" y1="300" x2="470" y2="300" stroke="#c8c4bc" stroke-width="1.5"/>
+    <!-- Supply -->
+    <line x1="55" y1="270" x2="400" y2="50" stroke="#b84848" stroke-width="2.5"/>
+    <text x="403" y="48" font-size="13" fill="#b84848" font-weight="600" font-family="Inter, sans-serif">S</text>
+    <!-- Demand -->
+    <line x1="55" y1="55" x2="400" y2="275" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="403" y="279" font-size="13" fill="#3a6a9a" font-weight="600" font-family="Inter, sans-serif">D</text>
+    <!-- Equilibrium at intersection -->
+    <circle cx="227" cy="162" r="7" fill="#3a8858"/>
+    <line x1="55" y1="162" x2="227" y2="162" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <line x1="227" y1="162" x2="227" y2="300" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="38" y="165" font-size="12" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">P*</text>
+    <text x="227" y="316" font-size="12" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Q*</text>
+    <!-- CS triangle shaded -->
+    <polygon points="55,55 55,162 227,162" fill="#daeaf6" opacity="0.7"/>
+    <text x="115" y="115" font-size="13" fill="#3a6a8c" font-weight="600" font-family="Inter, sans-serif">CS</text>
+    <!-- PS triangle shaded -->
+    <polygon points="55,270 55,162 227,162" fill="#d4eee8" opacity="0.7"/>
+    <text x="115" y="225" font-size="13" fill="#2a8878" font-weight="600" font-family="Inter, sans-serif">PS</text>
+    <!-- DWL triangle (if Q falls to Q1) -->
+    <line x1="55" y1="162" x2="340" y2="162" stroke="#9a7020" stroke-width="1" stroke-dasharray="4,3"/>
+    <line x1="340" y1="162" x2="340" y2="300" stroke="#9a7020" stroke-width="1" stroke-dasharray="4,3"/>
+    <polygon points="227,162 340,162 340,220" fill="#fde8c0" opacity="0.6"/>
+    <text x="298" y="195" font-size="11" fill="#9a7020" font-weight="600" font-family="Inter, sans-serif">DWL</text>
+    <text x="340" y="316" font-size="11" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif">Q₁ (restricted)</text>
+    <!-- Axis labels -->
+    <text x="24" y="163" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,24,163)">Price (P)</text>
+    <text x="262" y="338" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity (Q)</text>
+  </svg>
+</div>
+
+<h3>Allocative Efficiency (Unit 2.5 Part 3 &amp; Unit 2.11 Part 7)</h3>
+<p>Allocative efficiency occurs when resources are distributed to produce the combination of goods and services that <em>maximises consumer welfare</em>. This happens when:</p>
+<div class="formula">P = MC  (Price = Marginal Cost)</div>
+<p>At this point, the price consumers pay reflects the additional cost of producing the last unit. No welfare gain is possible by producing more or less — total social surplus (CS + PS) is maximised. <strong>The free market equilibrium is allocatively efficient.</strong></p>
+
+<p>In contrast:</p>
+<ul>
+  <li><strong>Monopoly</strong>: P &gt; MC → allocatively inefficient → deadweight loss</li>
+  <li><strong>Price controls</strong>: output ≠ Q* → allocatively inefficient → DWL</li>
+  <li><strong>Externalities</strong>: market price doesn't reflect social cost/benefit → market failure → allocative inefficiency</li>
+</ul>
+
+<h3>Calculations — Surplus Areas</h3>
+<div class="formula">Consumer Surplus = ½ × base × height<br/>= ½ × Q* × (Maximum WTP − P*)</div>
+<div class="formula">Producer Surplus = ½ × base × height<br/>= ½ × Q* × (P* − Minimum price producers accept)</div>
+<div class="formula">Total Welfare = CS + PS</div>
+<div class="formula">Deadweight Loss = ½ × (Q* − Q_actual) × (P_ceiling/floor − P_supply/demand at Q_actual)</div>
+
+<div class="box exam">
+  <div class="box-label">📝 Exam Technique</div>
+  <ul>
+    <li>Shade CS in one colour (e.g. blue), PS in another (e.g. green), DWL in a third (e.g. yellow/orange)</li>
+    <li>Always label the shaded areas with letters or words</li>
+    <li>For calculation questions: identify the triangle vertices from the graph, then apply ½ × base × height</li>
+    <li>Welfare loss (DWL) is <em>always a triangle</em> between the D and S curves</li>
+  </ul>
+</div>
+
+<!-- ============================================================ -->
+<!-- PRICE CONTROLS -->
+<!-- ============================================================ -->
+<div id="controls" class="unit-header red">
+  <span class="unit-num">UNIT 2.7</span>
+  <h2>Price Controls: Ceilings & Floors</h2>
+</div>
+
+<p>Price controls are government interventions that set prices above or below the market equilibrium. They are used to achieve goals like affordability or income support for producers — but always create allocative inefficiency.</p>
+
+<h3>Price Ceiling (Maximum Price)</h3>
+<p>A legal maximum price set <strong>below</strong> the equilibrium. Goods can be sold at or below this price. The goal is to make essential goods affordable for consumers.</p>
+
+<div class="graph-wrap">
+  <div class="graph-title">Price Ceiling — Creates Shortage & Deadweight Loss</div>
+  <svg viewBox="0 0 500 320" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="55" y1="25" x2="55" y2="280" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="55" y1="280" x2="450" y2="280" stroke="#c8c4bc" stroke-width="1.5"/>
+    <!-- Supply -->
+    <line x1="75" y1="255" x2="390" y2="45" stroke="#b84848" stroke-width="2.5"/>
+    <text x="393" y="43" font-size="13" fill="#b84848" font-weight="600" font-family="Inter, sans-serif">S</text>
+    <!-- Demand -->
+    <line x1="75" y1="50" x2="390" y2="255" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="393" y="259" font-size="13" fill="#3a6a9a" font-weight="600" font-family="Inter, sans-serif">D</text>
+    <!-- Equilibrium -->
+    <circle cx="232" cy="152" r="5" fill="#3a8858"/>
+    <line x1="55" y1="152" x2="232" y2="152" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <line x1="232" y1="152" x2="232" y2="280" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="40" y="155" font-size="11" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">P*</text>
+    <text x="232" y="294" font-size="11" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Q*</text>
+    <!-- Ceiling line -->
+    <line x1="55" y1="200" x2="450" y2="200" stroke="#6050a8" stroke-width="2.2" stroke-dasharray="7,4"/>
+    <text x="455" y="204" font-size="13" fill="#6050a8" font-weight="600" font-family="Inter, sans-serif">Pc (ceiling)</text>
+    <!-- Qs and Qd at ceiling -->
+    <line x1="170" y1="200" x2="170" y2="280" stroke="#b84848" stroke-width="1" stroke-dasharray="4,3"/>
+    <line x1="305" y1="200" x2="305" y2="280" stroke="#3a6a9a" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="170" y="294" font-size="11" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">Qs</text>
+    <text x="305" y="294" font-size="11" fill="#3a6a9a" text-anchor="middle" font-family="Inter, sans-serif">Qd</text>
+    <!-- Shortage arrow -->
+    <line x1="170" y1="270" x2="305" y2="270" stroke="#9a7020" stroke-width="2" marker-end="url(#ea)" marker-start="url(#es)"/>
+    <text x="237" y="265" font-size="12" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">SHORTAGE</text>
+    <!-- DWL triangle -->
+    <polygon points="170,200 232,152 232,200" fill="#fde8c0" opacity="0.75"/>
+    <text x="205" y="185" font-size="11" fill="#9a7020" font-weight="600" font-family="Inter, sans-serif">DWL</text>
+    <!-- Axis labels -->
+    <text x="24" y="155" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,24,155)">Price (P)</text>
+    <text x="255" y="314" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity (Q)</text>
+  </svg>
+</div>
+
+<h4>Effects of a Price Ceiling</h4>
+<ul>
+  <li><strong>Shortage</strong>: Qd &gt; Qs at Pc. Consumers want more than firms supply at this low price.</li>
+  <li><strong>Deadweight loss</strong>: output falls from Q* to Qs — total welfare decreases.</li>
+  <li><strong>CS change</strong>: some CS is gained (consumers pay less), but some is lost (fewer units traded). Net effect can go either way.</li>
+  <li><strong>PS falls</strong>: producers receive a lower price and sell fewer units.</li>
+  <li><strong>Non-price rationing</strong>: queues, waiting lists, black markets, favouritism emerge because market can't clear by price.</li>
+</ul>
+
+<h4>Real-World Examples of Price Ceilings</h4>
+<ul>
+  <li>Rent control (New York City, Sweden) — below-market rents → housing shortage</li>
+  <li>Petrol price caps during energy crises</li>
+  <li>Food price controls in Venezuela → severe shortages</li>
+</ul>
+
+<div class="divider"></div>
+
+<h3>Price Floor (Minimum Price)</h3>
+<p>A legal minimum price set <strong>above</strong> the equilibrium. Goods cannot be sold below this price. The goal is to support producers' incomes.</p>
+
+<div class="graph-wrap">
+  <div class="graph-title">Price Floor — Creates Surplus & Deadweight Loss</div>
+  <svg viewBox="0 0 500 320" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="55" y1="25" x2="55" y2="280" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="55" y1="280" x2="450" y2="280" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="75" y1="255" x2="390" y2="45" stroke="#b84848" stroke-width="2.5"/>
+    <text x="393" y="43" font-size="13" fill="#b84848" font-weight="600" font-family="Inter, sans-serif">S</text>
+    <line x1="75" y1="50" x2="390" y2="255" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="393" y="259" font-size="13" fill="#3a6a9a" font-weight="600" font-family="Inter, sans-serif">D</text>
+    <circle cx="232" cy="152" r="5" fill="#3a8858"/>
+    <line x1="55" y1="152" x2="232" y2="152" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <line x1="232" y1="152" x2="232" y2="280" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="40" y="155" font-size="11" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">P*</text>
+    <text x="232" y="294" font-size="11" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Q*</text>
+    <!-- Floor line -->
+    <line x1="55" y1="105" x2="450" y2="105" stroke="#9a7020" stroke-width="2.2" stroke-dasharray="7,4"/>
+    <text x="455" y="109" font-size="13" fill="#9a7020" font-weight="600" font-family="Inter, sans-serif">Pf (floor)</text>
+    <!-- Qd and Qs at floor -->
+    <line x1="160" y1="105" x2="160" y2="280" stroke="#3a6a9a" stroke-width="1" stroke-dasharray="4,3"/>
+    <line x1="310" y1="105" x2="310" y2="280" stroke="#b84848" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="160" y="294" font-size="11" fill="#3a6a9a" text-anchor="middle" font-family="Inter, sans-serif">Qd</text>
+    <text x="310" y="294" font-size="11" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">Qs</text>
+    <!-- Surplus arrow -->
+    <line x1="160" y1="270" x2="310" y2="270" stroke="#b84848" stroke-width="2"/>
+    <text x="235" y="265" font-size="12" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">SURPLUS</text>
+    <!-- DWL triangle -->
+    <polygon points="160,105 232,152 232,105" fill="#fde8c0" opacity="0.75"/>
+    <text x="212" y="128" font-size="11" fill="#9a7020" font-weight="600" font-family="Inter, sans-serif">DWL</text>
+    <text x="24" y="155" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,24,155)">Price (P)</text>
+    <text x="255" y="314" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity (Q)</text>
+  </svg>
+</div>
+
+<h4>Effects of a Price Floor</h4>
+<ul>
+  <li><strong>Surplus</strong>: Qs &gt; Qd at Pf. Firms want to sell more than consumers buy at this high price.</li>
+  <li><strong>DWL</strong>: output falls from Q* to Qd — total welfare decreases.</li>
+  <li><strong>PS change</strong>: PS may rise (higher price) but some is lost (fewer units sold).</li>
+  <li><strong>CS falls</strong>: consumers pay more and buy fewer units.</li>
+  <li><strong>Government may need to buy surplus</strong> to maintain the floor (common in EU agriculture).</li>
+</ul>
+
+<h4>Real-World Examples of Price Floors</h4>
+<ul>
+  <li><strong>Minimum wage</strong> — labour market floor. If set above equilibrium wage, creates unemployment (labour surplus).</li>
+  <li><strong>EU Common Agricultural Policy (CAP)</strong> — guarantees minimum prices for farmers → food surpluses ("butter mountains", "wine lakes")</li>
+  <li><strong>Tobacco price floors</strong> — to reduce consumption</li>
+</ul>
+
+<div class="box exam">
+  <div class="box-label">📝 Memory trick & Exam Tips</div>
+  <ul>
+    <li><strong>Ceiling is LOW</strong> (a ceiling is above you but set low in price) → below equilibrium → shortage</li>
+    <li><strong>Floor is HIGH</strong> (a floor is below you but set high in price) → above equilibrium → surplus</li>
+    <li>Both cause DWL — always draw and shade the DWL triangle. Label it clearly.</li>
+    <li>Show CS and PS before and after to discuss who gains and who loses.</li>
+    <li>Always note: the price control only works if it's "binding" — a ceiling above P* or floor below P* has no effect.</li>
+  </ul>
+</div>
+
+<!-- ============================================================ -->
+<!-- EXTERNALITIES -->
+<!-- ============================================================ -->
+<div id="externalities" class="unit-header teal">
+  <span class="unit-num">UNIT 2.8</span>
+  <h2>Externalities of Production &amp; Consumption</h2>
+</div>
+
+<p>An <strong>externality</strong> is a cost or benefit that falls on a third party not involved in the economic transaction. Because the market price doesn't reflect these external effects, the free market fails to allocate resources optimally — this is called <strong>market failure</strong>.</p>
+
+<h3>Key Terms</h3>
+<ul>
+  <li><strong>Marginal Private Cost (MPC)</strong> = cost borne by the producer of making one more unit</li>
+  <li><strong>Marginal Social Cost (MSC)</strong> = MPC + negative externality (external cost). MSC &gt; MPC when negative externality exists.</li>
+  <li><strong>Marginal Private Benefit (MPB)</strong> = benefit received by the consumer</li>
+  <li><strong>Marginal Social Benefit (MSB)</strong> = MPB + positive externality. MSB &gt; MPB when positive externality exists.</li>
+  <li><strong>Socially Optimal Output (Q*)</strong> = where MSB = MSC</li>
+  <li><strong>Market Output (Qm)</strong> = where MPC = MPB (what firms/consumers actually do)</li>
+</ul>
+
+<div class="graph-row">
+  <div class="graph-wrap">
+    <div class="graph-title">Negative Production Externality (e.g. pollution)</div>
+    <svg viewBox="0 0 300 240" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="40" y1="210" x2="275" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <!-- MPC (private supply) -->
+      <line x1="40" y1="185" x2="240" y2="35" stroke="#b84848" stroke-width="2"/>
+      <text x="243" y="33" font-size="10" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">MPC (S)</text>
+      <!-- MSC (above MPC) -->
+      <line x1="40" y1="155" x2="220" y2="25" stroke="#c03838" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="223" y="23" font-size="10" fill="#c03838" font-family="Inter, sans-serif" font-weight="600">MSC</text>
+      <!-- External cost gap -->
+      <line x1="185" y1="87" x2="185" y2="67" stroke="#9a7020" stroke-width="1.5" marker-end="url(#ea2)"/>
+      <text x="192" y="80" font-size="9" fill="#9a7020" font-family="Inter, sans-serif">Ext. cost</text>
+      <!-- MSB = D -->
+      <line x1="40" y1="35" x2="240" y2="185" stroke="#3a6a9a" stroke-width="2"/>
+      <text x="243" y="189" font-size="10" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">MSB=D</text>
+      <!-- Market equilibrium (MPC=D) -->
+      <circle cx="140" cy="110" r="4" fill="#a8a49e"/>
+      <line x1="40" y1="110" x2="140" y2="110" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <line x1="140" y1="110" x2="140" y2="210" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <text x="140" y="222" font-size="9" fill="#a8a49e" text-anchor="middle" font-family="Inter, sans-serif">Qm</text>
+      <!-- Optimal (MSC=MSB) -->
+      <circle cx="105" cy="120" r="4" fill="#3a8858"/>
+      <line x1="40" y1="120" x2="105" y2="120" stroke="#3a8858" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <line x1="105" y1="120" x2="105" y2="210" stroke="#3a8858" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <text x="105" y="222" font-size="9" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Q*</text>
+      <!-- DWL triangle -->
+      <polygon points="105,120 140,110 140,95" fill="#fde8c0" opacity="0.8"/>
+      <text x="148" y="108" font-size="9" fill="#9a7020" font-family="Inter, sans-serif">DWL</text>
+      <text x="22" y="115" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,115)">Price / Cost</text>
+      <text x="157" y="230" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity</text>
+    </svg>
+  </div>
+  <div class="graph-wrap">
+    <div class="graph-title">Positive Production Externality (e.g. R&D, training)</div>
+    <svg viewBox="0 0 300 240" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="40" y1="210" x2="275" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <!-- MPC = MSC (same — no external cost) -->
+      <line x1="40" y1="185" x2="240" y2="35" stroke="#b84848" stroke-width="2"/>
+      <text x="243" y="33" font-size="10" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">MPC=MSC</text>
+      <!-- MPB = D -->
+      <line x1="40" y1="40" x2="240" y2="185" stroke="#3a6a9a" stroke-width="1.8" stroke-dasharray="5,3"/>
+      <text x="243" y="189" font-size="10" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">MPB</text>
+      <!-- MSB (above MPB) -->
+      <line x1="40" y1="20" x2="210" y2="155" stroke="#3a8858" stroke-width="2"/>
+      <text x="213" y="158" font-size="10" fill="#3a8858" font-family="Inter, sans-serif" font-weight="600">MSB</text>
+      <!-- Ext benefit gap -->
+      <text x="142" y="85" font-size="9" fill="#9a7020" font-family="Inter, sans-serif">Ext. benefit</text>
+      <!-- Market eq -->
+      <circle cx="140" cy="113" r="4" fill="#a8a49e"/>
+      <line x1="40" y1="113" x2="140" y2="113" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <line x1="140" y1="113" x2="140" y2="210" stroke="#c0bbb4" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <text x="140" y="222" font-size="9" fill="#a8a49e" text-anchor="middle" font-family="Inter, sans-serif">Qm</text>
+      <!-- Optimal -->
+      <circle cx="170" cy="97" r="4" fill="#3a8858"/>
+      <line x1="40" y1="97" x2="170" y2="97" stroke="#3a8858" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <line x1="170" y1="97" x2="170" y2="210" stroke="#3a8858" stroke-width="0.8" stroke-dasharray="3,2"/>
+      <text x="170" y="222" font-size="9" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Q*</text>
+      <!-- DWL triangle -->
+      <polygon points="140,113 170,97 140,90" fill="#d4eee8" opacity="0.8"/>
+      <text x="155" y="100" font-size="9" fill="#2a8878" font-family="Inter, sans-serif">DWL</text>
+      <text x="22" y="115" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,115)">Price / Cost</text>
+      <text x="157" y="230" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity</text>
+    </svg>
+  </div>
+</div>
+
+<h4>All Four Types of Externalities</h4>
+<table>
+  <tr><th>Type</th><th>Who is affected</th><th>Market result</th><th>Welfare</th><th>Government solutions</th></tr>
+  <tr><td><strong>Negative Production</strong> (e.g. factory pollution)</td><td>Third parties (local community, environment)</td><td>MSC &gt; MPC → Overproduction (Qm &gt; Q*)</td><td>DWL; society pays external cost</td><td>Carbon/Pigouvian tax, tradeable permits, regulations</td></tr>
+  <tr><td><strong>Positive Production</strong> (e.g. firm training workers)</td><td>Society (trained workers move to other firms)</td><td>MSB &gt; MPB → Underproduction (Qm &lt; Q*)</td><td>DWL; society misses external benefit</td><td>Subsidies to producers, direct government provision</td></tr>
+  <tr><td><strong>Negative Consumption</strong> (e.g. smoking, alcohol)</td><td>Third parties (passive smokers, drink-drive victims)</td><td>MSC &gt; MPC → Overconsumption (Qm &gt; Q*)</td><td>DWL; health and social costs</td><td>Sin taxes, regulations, advertising bans</td></tr>
+  <tr><td><strong>Positive Consumption</strong> (e.g. education, vaccination)</td><td>Society (herd immunity, more skilled workforce)</td><td>MSB &gt; MPB → Underconsumption (Qm &lt; Q*)</td><td>DWL; society misses external benefit</td><td>Subsidies to consumers, compulsory consumption (school attendance)</td></tr>
+</table>
+
+<h3>Pigouvian Tax (Negative Externality Solution)</h3>
+<p>A tax equal to the marginal external cost, designed to shift MPC up to MSC so the market equilibrium matches the socially optimal output. Named after economist Arthur Pigou.</p>
+<div class="formula">Optimal tax = Marginal External Cost (MEC)<br/>= MSC − MPC at the socially optimal output Q*</div>
+<p>Example: carbon tax of $50/tonne CO₂ in Sweden — designed to internalise the external cost of carbon emissions and reduce pollution.</p>
+
+<div id="common-pool"></div>
+<h3>Common Pool Resources</h3>
+<p>Common pool resources (CPRs) are goods that are <strong>rival</strong> (one person's use reduces availability for others) but <strong>non-excludable</strong> (you cannot prevent others from using them). Examples: fish stocks in international waters, shared groundwater aquifers, rainforest timber, clean air.</p>
+
+<h4>The Tragedy of the Commons</h4>
+<p>Individual actors, acting rationally in their own self-interest, deplete a shared resource even when it's against everyone's collective long-term interest. Each individual has an incentive to use as much as possible before others do — but if everyone does this, the resource is destroyed. First described by Garrett Hardin (1968).</p>
+
+<h4>Why markets fail with CPRs</h4>
+<ul>
+  <li>No price signal — access is free, so there's no cost to using the resource</li>
+  <li>MSC of usage is positive (depletion), but MPC to the individual is zero</li>
+  <li>This is a type of negative externality — overuse by one person imposes costs on all others</li>
+</ul>
+
+<h4>Solutions to the Tragedy of the Commons</h4>
+<ul>
+  <li><strong>Government regulation</strong> — fishing quotas, logging permits, emission limits</li>
+  <li><strong>Tradeable permits</strong> — cap-and-trade schemes (EU ETS for carbon); gives the resource a market price</li>
+  <li><strong>Property rights (Coase Theorem)</strong> — if property rights are assigned and transaction costs are low, parties can negotiate an efficient outcome</li>
+  <li><strong>Community management</strong> — Elinor Ostrom's research showed communities can self-regulate CPRs effectively through rules, monitoring and sanctions (Nobel Prize 2009)</li>
+  <li><strong>International agreements</strong> — Paris Agreement, CITES (endangered species trade), Law of the Sea</li>
+</ul>
+
+<div class="box world">
+  <div class="box-label">🌍 Real World Example</div>
+  <p><strong>North Atlantic Cod Collapse (Canada, 1992):</strong> Overfishing of Grand Banks cod stocks led to the collapse of one of the world's largest fish populations. The Canadian government had to impose a total moratorium, devastating local fishing communities. Classic tragedy of the commons — each fishing nation had incentive to maximise its own catch while stocks lasted.</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- MARKET POWER -->
+<!-- ============================================================ -->
+<div id="market-power" class="unit-header purple">
+  <span class="unit-num">UNIT 2.11</span>
+  <h2>Market Power &amp; Market Structures</h2>
+</div>
+
+<p><strong>Market power</strong> is the ability of a firm to set its price above marginal cost (above the competitive level). The degree of market power depends on the number of firms, product differentiation, barriers to entry, and control over supply.</p>
+
+<h3>Market Structure Spectrum</h3>
+<div class="graph-wrap" style="overflow-x:auto;">
+  <svg viewBox="0 0 700 100" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="specGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" style="stop-color:#3a8858;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#b84848;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect x="40" y="40" width="620" height="16" rx="8" fill="url(#specGrad)"/>
+    <text x="40" y="35" font-size="11" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Perfect Competition</text>
+    <text x="230" y="35" font-size="11" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Monopolistic Comp.</text>
+    <text x="470" y="35" font-size="11" fill="#6050a8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Oligopoly</text>
+    <text x="660" y="35" font-size="11" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Monopoly</text>
+    <text x="40" y="75" font-size="10" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Most competitive</text>
+    <text x="660" y="75" font-size="10" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">Least competitive</text>
+    <text x="350" y="75" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">→ increasing market power →</text>
+  </svg>
+</div>
+
+<h3>Comparison Table</h3>
+<table>
+  <tr><th>Feature</th><th style="color:#5bbc8a">Perfect Competition</th><th style="color:#e0a84a">Monopolistic Comp.</th><th style="color:#a07dd6">Oligopoly</th><th style="color:#d55b5b">Monopoly</th></tr>
+  <tr><td>Number of firms</td><td>Many</td><td>Many</td><td>Few (3–5 dominate)</td><td>One</td></tr>
+  <tr><td>Product</td><td>Identical/homogeneous</td><td>Differentiated</td><td>Similar or differentiated</td><td>Unique, no substitute</td></tr>
+  <tr><td>Barriers to entry</td><td>None</td><td>Low</td><td>High</td><td>Very high</td></tr>
+  <tr><td>Price control</td><td>Price taker (P = AR = MR)</td><td>Some pricing power</td><td>Significant (interdependent)</td><td>Price maker (P &gt; MR)</td></tr>
+  <tr><td>Long-run profit</td><td>Normal profit only</td><td>Normal profit only</td><td>Supernormal possible</td><td>Supernormal profit</td></tr>
+  <tr><td>Allocative efficiency</td><td>Yes (P = MC)</td><td>No (P &gt; MC)</td><td>No</td><td>No (P &gt; MC, DWL)</td></tr>
+  <tr><td>Examples</td><td>Wheat farming, forex</td><td>Restaurants, clothing</td><td>Airlines, smartphones, oil</td><td>Utilities, rail</td></tr>
+</table>
+
+<!-- Perfect Competition diagram -->
+<h3>Perfect Competition Diagram</h3>
+<div class="graph-row">
+  <div class="graph-wrap">
+    <div class="graph-title">Perfectly Competitive Firm — Short Run (Supernormal Profit)</div>
+    <svg viewBox="0 0 320 240" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="40" y1="210" x2="290" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <!-- MC (U-shaped approximation) -->
+      <path d="M 55 185 Q 110 90 160 75 Q 210 62 265 40" fill="none" stroke="#b84848" stroke-width="2"/>
+      <text x="268" y="38" font-size="10" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">MC</text>
+      <!-- ATC (U-shaped) -->
+      <path d="M 55 175 Q 120 110 165 100 Q 210 92 265 80" fill="none" stroke="#9a7020" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="268" y="80" font-size="10" fill="#9a7020" font-family="Inter, sans-serif" font-weight="600">ATC</text>
+      <!-- AR = MR = P (horizontal, price taker) -->
+      <line x1="40" y1="80" x2="280" y2="80" stroke="#3a8858" stroke-width="2"/>
+      <text x="283" y="83" font-size="10" fill="#3a8858" font-family="Inter, sans-serif" font-weight="600">P=AR=MR</text>
+      <!-- MR=MC at Q* -->
+      <line x1="175" y1="80" x2="175" y2="210" stroke="#3a8858" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="175" y="222" font-size="10" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Q*</text>
+      <!-- Profit rectangle (P above ATC) -->
+      <rect x="40" y="80" width="135" height="20" fill="#d4eee8" opacity="0.7"/>
+      <text x="107" y="94" font-size="10" fill="#2a8878" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Supernormal Profit</text>
+      <text x="24" y="115" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,24,115)">Price</text>
+      <text x="165" y="230" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity</text>
+    </svg>
+  </div>
+  <div class="graph-wrap">
+    <div class="graph-title">Perfectly Competitive Firm — Long Run (Normal Profit)</div>
+    <svg viewBox="0 0 320 240" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="40" y1="210" x2="290" y2="210" stroke="#c8c4bc" stroke-width="1.2"/>
+      <path d="M 55 185 Q 110 90 160 75 Q 210 62 265 40" fill="none" stroke="#b84848" stroke-width="2"/>
+      <text x="268" y="38" font-size="10" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">MC</text>
+      <path d="M 55 175 Q 120 110 165 100 Q 210 92 265 80" fill="none" stroke="#9a7020" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="268" y="80" font-size="10" fill="#9a7020" font-family="Inter, sans-serif" font-weight="600">ATC</text>
+      <!-- P = min ATC (tangent) -->
+      <line x1="40" y1="100" x2="280" y2="100" stroke="#3a8858" stroke-width="2"/>
+      <text x="283" y="103" font-size="10" fill="#3a8858" font-family="Inter, sans-serif" font-weight="600">P=AR=MR</text>
+      <line x1="165" y1="100" x2="165" y2="210" stroke="#3a8858" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="165" y="222" font-size="10" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Q*</text>
+      <text x="107" y="95" font-size="10" fill="#2a8878" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Normal Profit only (P=ATC)</text>
+      <text x="24" y="115" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,24,115)">Price</text>
+      <text x="165" y="230" font-size="10" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity</text>
+    </svg>
+  </div>
+</div>
+
+<p>In the <strong>short run</strong> for perfect competition: supernormal profits attract new entrants → supply increases → price falls → profits eroded to normal. In the <strong>long run</strong>: P = min ATC. The firm is both allocatively efficient (P=MC) and productively efficient (P=min ATC).</p>
+
+<!-- ============================================================ -->
+<!-- MONOPOLY -->
+<!-- ============================================================ -->
+<div id="monopoly" class="unit-header red">
+  <span class="unit-num">UNIT 2.11 PARTS 8–12</span>
+  <h2>Monopoly — Profit Maximization &amp; Welfare Analysis</h2>
+</div>
+
+<h3>Characteristics of Monopoly</h3>
+<ul>
+  <li>Single seller — one firm IS the industry</li>
+  <li>Unique product with no close substitutes</li>
+  <li>Significant barriers to entry: legal (patents, licences), natural (high fixed costs, economies of scale), technological, resource control</li>
+  <li><strong>Price maker</strong>: faces the downward-sloping market demand curve</li>
+  <li>MR &lt; AR (price) because to sell more units, monopolist must lower price on ALL units</li>
+</ul>
+
+<h3>Why MR &lt; AR in Monopoly</h3>
+<p>A competitive firm can sell as many units as it wants at market price (MR = P). A monopolist faces a downward-sloping demand curve — to sell one more unit, it must lower the price on all units sold. So the extra revenue from the additional unit (MR) is less than the price charged (AR). MR falls twice as fast as AR, so the MR curve has the same y-intercept as the D curve but twice the slope.</p>
+
+<div class="graph-wrap">
+  <div class="graph-title">Monopoly — Full Diagram (Profit Maximization, Supernormal Profit, DWL)</div>
+  <svg viewBox="0 0 560 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="50" y1="25" x2="50" y2="310" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="50" y1="310" x2="520" y2="310" stroke="#c8c4bc" stroke-width="1.5"/>
+    <!-- AR = D -->
+    <line x1="60" y1="50" x2="480" y2="295" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="483" y="299" font-size="12" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">AR = D</text>
+    <!-- MR (twice slope) -->
+    <line x1="60" y1="50" x2="270" y2="295" stroke="#6050a8" stroke-width="2.5"/>
+    <text x="273" y="303" font-size="12" fill="#6050a8" font-family="Inter, sans-serif" font-weight="600">MR</text>
+    <!-- MC (upward sloping) -->
+    <line x1="60" y1="270" x2="450" y2="80" stroke="#b84848" stroke-width="2.5"/>
+    <text x="453" y="78" font-size="12" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">MC</text>
+    <!-- ATC -->
+    <path d="M 60 280 Q 150 175 205 160 Q 280 145 450 135" fill="none" stroke="#9a7020" stroke-width="2" stroke-dasharray="6,3"/>
+    <text x="453" y="135" font-size="12" fill="#9a7020" font-family="Inter, sans-serif" font-weight="600">ATC</text>
+    <!-- MR = MC at Qm -->
+    <circle cx="185" cy="205" r="5" fill="#6050a8"/>
+    <line x1="50" y1="205" x2="185" y2="205" stroke="#6050a8" stroke-width="1" stroke-dasharray="5,3"/>
+    <line x1="185" y1="205" x2="185" y2="310" stroke="#6050a8" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="185" y="325" font-size="11" fill="#6050a8" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Qm</text>
+    <!-- Price from Qm up to D curve -->
+    <line x1="185" y1="140" x2="185" y2="205" stroke="#3a6a9a" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="50" y1="140" x2="185" y2="140" stroke="#3a6a9a" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="35" y="143" font-size="11" fill="#3a6a9a" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Pm</text>
+    <!-- ATC at Qm -->
+    <line x1="50" y1="165" x2="185" y2="165" stroke="#9a7020" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="35" y="168" font-size="11" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif">ATCm</text>
+    <!-- Supernormal profit rectangle -->
+    <rect x="50" y="140" width="135" height="25" fill="#d4eee8" opacity="0.75"/>
+    <text x="117" y="156" font-size="11" fill="#2a8878" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Supernormal Profit</text>
+    <!-- Competitive output (P=MC) -->
+    <circle cx="300" cy="175" r="4" fill="#3a8858"/>
+    <line x1="300" y1="175" x2="300" y2="310" stroke="#3a8858" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="300" y="325" font-size="11" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Qc (competitive)</text>
+    <!-- DWL triangle -->
+    <polygon points="185,140 300,175 185,205" fill="#fde8c0" opacity="0.75"/>
+    <text x="230" y="180" font-size="11" fill="#9a7020" font-family="Inter, sans-serif" font-weight="600">DWL</text>
+    <!-- Axis labels -->
+    <text x="22" y="168" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,168)">Price / Cost</text>
+    <text x="285" y="345" font-size="13" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity</text>
+  </svg>
+</div>
+
+<h3>Step-by-Step: How to Draw and Explain the Monopoly Diagram</h3>
+<ol>
+  <li>Draw axes (Price on y-axis, Quantity on x-axis)</li>
+  <li>Draw downward-sloping D curve (= AR curve) — label it AR = D</li>
+  <li>Draw MR curve: same y-intercept as D but twice the gradient (reaches x-axis at halfway to where D reaches x-axis)</li>
+  <li>Draw upward-sloping MC curve — label MC</li>
+  <li>Draw U-shaped ATC below the MC curve — label ATC</li>
+  <li>Find <strong>profit-maximising output</strong> where MR = MC → drop line to x-axis → label Qm</li>
+  <li>From Qm, go UP to the D (AR) curve → horizontal line to y-axis → label Pm (monopoly price)</li>
+  <li>Find ATC at Qm → label ATCm on y-axis</li>
+  <li>Shade the <strong>supernormal profit rectangle</strong> between Pm and ATCm, from 0 to Qm</li>
+  <li>Show <strong>competitive output</strong> Qc where MC = D → label on x-axis</li>
+  <li>Shade the <strong>DWL triangle</strong> between Qm and Qc, between D and MC curves</li>
+</ol>
+
+<h3>Monopoly vs. Perfect Competition Comparison</h3>
+<table>
+  <tr><th>Feature</th><th style="color:#5bbc8a">Perfect Competition</th><th style="color:#d55b5b">Monopoly</th></tr>
+  <tr><td>Price</td><td>P = MC (lower)</td><td>P &gt; MC (higher)</td></tr>
+  <tr><td>Output</td><td>Q = Qc (higher)</td><td>Q = Qm (lower)</td></tr>
+  <tr><td>Profit</td><td>Normal (long run)</td><td>Supernormal (sustained)</td></tr>
+  <tr><td>Allocative efficiency</td><td>Yes</td><td>No (DWL exists)</td></tr>
+  <tr><td>Productive efficiency</td><td>Yes (P = min ATC)</td><td>Not usually</td></tr>
+  <tr><td>Consumer surplus</td><td>Maximum</td><td>Reduced</td></tr>
+  <tr><td>Innovation</td><td>Less incentive (normal profit only)</td><td>More resources for R&D</td></tr>
+</table>
+
+<h3>Advantages of Monopoly (Evaluative Points)</h3>
+<ul>
+  <li><strong>Economies of scale</strong> — large monopolists may produce at lower long-run average costs, potentially passing savings to consumers</li>
+  <li><strong>Research & Development</strong> — supernormal profits fund innovation (e.g. pharmaceutical patents incentivise drug development)</li>
+  <li><strong>Natural monopoly</strong> — in industries with very high fixed costs (rail networks, water pipes), one firm may be the most efficient structure</li>
+  <li><strong>Dynamic efficiency</strong> — monopolists invest in improving products over time</li>
+</ul>
+
+<div class="box exam">
+  <div class="box-label">📝 Paper 1 Essay Structure (15 marks)</div>
+  <ul>
+    <li><strong>Introduction:</strong> Define market power, define monopoly, state thesis (e.g. "monopoly causes welfare loss but may have compensating dynamic benefits")</li>
+    <li><strong>Body 1:</strong> Draw and explain the monopoly diagram fully — show Pm, Qm, supernormal profit, DWL, compare to Qc</li>
+    <li><strong>Body 2:</strong> Government intervention — antitrust law, price regulation (cap at P=MC for allocative efficiency, or P=ATC for normal profit), nationalisation, demergers</li>
+    <li><strong>Body 3:</strong> Evaluate — advantages of monopoly (economies of scale, R&D, natural monopoly), limitations of regulation</li>
+    <li><strong>Conclusion:</strong> Weigh up — context matters. Natural monopolies may need price regulation not breakup. R&D-intensive industries need patent protection.</li>
+    <li><strong>Real-world example throughout:</strong> Google (search engine monopoly, EU fined €2.42bn 2017); Microsoft antitrust case (US, 2001); Amazon; pharmaceutical patents</li>
+  </ul>
+</div>
+
+<div class="box world">
+  <div class="box-label">🌍 Real World Example — Market Power</div>
+  <p><strong>Google (Alphabet):</strong> Controls approximately 90% of the global search engine market. This constitutes significant market power — ability to charge advertisers above-competitive rates and impose conditions on phone manufacturers (Android). The EU fined Google €2.42 billion in 2017 for abusing its dominant position in search to favour its own shopping service. This is a textbook government intervention in response to market power abuse (Unit 2.11 Part 18). Google argues its dominance comes from superior product quality — but the DWL to society through reduced competition in adjacent markets is documented.</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- MONOPOLISTIC COMPETITION -->
+<!-- ============================================================ -->
+<div id="moncomp" class="unit-header amber">
+  <span class="unit-num">UNIT 2.11 PARTS 13–14</span>
+  <h2>Monopolistic Competition</h2>
+</div>
+
+<p>Monopolistic competition combines elements of both monopoly and perfect competition. Firms have some market power (because products are differentiated) but the market remains highly competitive (many firms, low barriers to entry).</p>
+
+<h3>Characteristics</h3>
+<ul>
+  <li><strong>Many firms</strong> competing — each small relative to the market</li>
+  <li><strong>Differentiated products</strong> — each firm's product is slightly different (brand, quality, location, service). This gives each firm a downward-sloping demand curve and some pricing power.</li>
+  <li><strong>Low barriers to entry and exit</strong></li>
+  <li><strong>Non-price competition</strong>: advertising, branding, product development are more important than price</li>
+</ul>
+
+<div class="graph-row">
+  <div class="graph-wrap">
+    <div class="graph-title">Monopolistic Competition — Short Run (Supernormal Profit)</div>
+    <svg viewBox="0 0 310 230" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="200" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="40" y1="200" x2="285" y2="200" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="55" y1="40" x2="260" y2="185" stroke="#3a6a9a" stroke-width="2"/>
+      <text x="263" y="189" font-size="10" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">AR=D</text>
+      <line x1="55" y1="40" x2="157" y2="185" stroke="#6050a8" stroke-width="2"/>
+      <text x="160" y="192" font-size="10" fill="#6050a8" font-family="Inter, sans-serif" font-weight="600">MR</text>
+      <path d="M 60 180 Q 110 110 140 95 Q 175 80 255 65" fill="none" stroke="#b84848" stroke-width="2"/>
+      <text x="258" y="63" font-size="10" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">MC</text>
+      <path d="M 60 175 Q 115 125 148 115 Q 190 106 255 100" fill="none" stroke="#9a7020" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="258" y="100" font-size="10" fill="#9a7020" font-family="Inter, sans-serif" font-weight="600">ATC</text>
+      <!-- MR=MC at Qm -->
+      <line x1="140" y1="120" x2="140" y2="200" stroke="#6050a8" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="140" y="212" font-size="9" fill="#6050a8" text-anchor="middle" font-family="Inter, sans-serif">Qm</text>
+      <line x1="40" y1="105" x2="140" y2="105" stroke="#3a6a9a" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="28" y="108" font-size="9" fill="#3a6a9a" text-anchor="middle" font-family="Inter, sans-serif">Pm</text>
+      <line x1="40" y1="117" x2="140" y2="117" stroke="#9a7020" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="28" y="120" font-size="9" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif">ATC</text>
+      <rect x="40" y="105" width="100" height="12" fill="#d4eee8" opacity="0.7"/>
+      <text x="90" y="114" font-size="9" fill="#2a8878" text-anchor="middle" font-family="Inter, sans-serif">Supernormal Profit</text>
+      <text x="22" y="110" font-size="9" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,110)">Price</text>
+    </svg>
+  </div>
+  <div class="graph-wrap">
+    <div class="graph-title">Monopolistic Competition — Long Run (Normal Profit)</div>
+    <svg viewBox="0 0 310 230" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="20" x2="40" y2="200" stroke="#c8c4bc" stroke-width="1.2"/>
+      <line x1="40" y1="200" x2="285" y2="200" stroke="#c8c4bc" stroke-width="1.2"/>
+      <!-- New demand (shifted left due to new entrants) -->
+      <line x1="55" y1="60" x2="225" y2="185" stroke="#3a6a9a" stroke-width="2"/>
+      <text x="228" y="189" font-size="10" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">AR=D (new)</text>
+      <line x1="55" y1="60" x2="140" y2="185" stroke="#6050a8" stroke-width="2"/>
+      <text x="143" y="192" font-size="10" fill="#6050a8" font-family="Inter, sans-serif" font-weight="600">MR</text>
+      <path d="M 60 180 Q 110 110 140 95 Q 175 80 255 65" fill="none" stroke="#b84848" stroke-width="2"/>
+      <text x="258" y="63" font-size="10" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">MC</text>
+      <path d="M 60 175 Q 115 125 148 115 Q 190 106 255 100" fill="none" stroke="#9a7020" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="258" y="100" font-size="10" fill="#9a7020" font-family="Inter, sans-serif" font-weight="600">ATC</text>
+      <!-- MR=MC and P=ATC (tangent) -->
+      <line x1="118" y1="118" x2="118" y2="200" stroke="#6050a8" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="118" y="212" font-size="9" fill="#6050a8" text-anchor="middle" font-family="Inter, sans-serif">Qm</text>
+      <line x1="40" y1="118" x2="118" y2="118" stroke="#3a8858" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="28" y="121" font-size="9" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">Pm=ATC</text>
+      <text x="90" y="112" font-size="9" fill="#2a8878" text-anchor="middle" font-family="Inter, sans-serif">Normal Profit (P=ATC)</text>
+      <text x="22" y="110" font-size="9" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,110)">Price</text>
+    </svg>
+  </div>
+</div>
+
+<h3>Long-Run Adjustment Process</h3>
+<p>Short-run supernormal profits attract new entrants → market becomes more crowded → each existing firm's demand falls (D curve shifts LEFT) → eventually P = ATC → only normal profits remain. In the long run, the D curve is tangent to the ATC curve at Qm.</p>
+
+<h3>Key Inefficiencies of Monopolistic Competition</h3>
+<ul>
+  <li><strong>Allocative inefficiency</strong>: P &gt; MC in long run → DWL persists</li>
+  <li><strong>Productive inefficiency</strong>: P &gt; min ATC → firms operate with excess capacity</li>
+  <li><strong>Excess capacity</strong>: each firm produces at less than its optimal output → resources not fully utilised</li>
+</ul>
+<p>However, society benefits from <strong>product variety and choice</strong> — the inefficiency may be the "cost" of diversity. Consumers may value variety more than efficiency losses.</p>
+
+<!-- ============================================================ -->
+<!-- OLIGOPOLY -->
+<!-- ============================================================ -->
+<div id="oligopoly" class="unit-header purple">
+  <span class="unit-num">UNIT 2.11 PART 15</span>
+  <h2>Oligopoly</h2>
+</div>
+
+<h3>Characteristics</h3>
+<ul>
+  <li><strong>Few large firms</strong> dominate the market (e.g. 4 firms control 70%+ of market share)</li>
+  <li><strong>High concentration ratio</strong>: CR4 or CR8 used to measure</li>
+  <li><strong>Interdependence</strong>: each firm's decisions depend on and affect rivals' behaviour</li>
+  <li><strong>High barriers to entry</strong>: brand loyalty, economies of scale, patents, capital requirements</li>
+  <li>Products may be <strong>homogeneous</strong> (oil, steel) or <strong>differentiated</strong> (cars, smartphones)</li>
+</ul>
+
+<h3>The Kinked Demand Curve Model</h3>
+<p>This model explains price rigidity in oligopoly. Firms assume rivals will <em>follow price cuts</em> but <em>ignore price rises</em>. This means:</p>
+<ul>
+  <li>If a firm raises price: rivals don't follow → firm loses many customers → demand is <strong>elastic</strong> above current price</li>
+  <li>If a firm cuts price: rivals match the cut → firm gains few customers → demand is <strong>inelastic</strong> below current price</li>
+</ul>
+<p>Result: a kinked demand curve at the current price P*, with a gap in the MR curve (discontinuity). Even if MC changes within the MC gap, the profit-maximising price stays at P* — this explains why oligopoly prices tend to be <strong>sticky</strong>.</p>
+
+<div class="graph-wrap">
+  <div class="graph-title">Kinked Demand Curve — Oligopoly Price Rigidity</div>
+  <svg viewBox="0 0 460 290" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="45" y1="20" x2="45" y2="260" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="45" y1="260" x2="420" y2="260" stroke="#c8c4bc" stroke-width="1.5"/>
+    <!-- Elastic segment (above kink) -->
+    <line x1="60" y1="50" x2="220" y2="130" stroke="#3a6a9a" stroke-width="2.5"/>
+    <!-- Inelastic segment (below kink) -->
+    <line x1="220" y1="130" x2="380" y2="245" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="383" y="249" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">D (kinked)</text>
+    <!-- MR upper segment -->
+    <line x1="60" y1="50" x2="140" y2="130" stroke="#6050a8" stroke-width="2.2"/>
+    <!-- MR gap (discontinuity) -->
+    <line x1="140" y1="130" x2="140" y2="210" stroke="#6050a8" stroke-width="1.5" stroke-dasharray="3,3"/>
+    <text x="143" y="175" font-size="10" fill="#6050a8" font-family="Inter, sans-serif">GAP</text>
+    <!-- MR lower segment -->
+    <line x1="140" y1="210" x2="300" y2="250" stroke="#6050a8" stroke-width="2.2"/>
+    <text x="303" y="254" font-size="11" fill="#6050a8" font-family="Inter, sans-serif" font-weight="600">MR</text>
+    <!-- MC range that stays at Qm -->
+    <line x1="45" y1="170" x2="350" y2="60" stroke="#b84848" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="353" y="58" font-size="10" fill="#b84848" font-family="Inter, sans-serif">MC₁</text>
+    <line x1="45" y1="200" x2="350" y2="100" stroke="#b84848" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="353" y="99" font-size="10" fill="#b84848" font-family="Inter, sans-serif">MC₂</text>
+    <!-- Kink point -->
+    <circle cx="220" cy="130" r="6" fill="#9a7020"/>
+    <line x1="45" y1="130" x2="220" y2="130" stroke="#9a7020" stroke-width="1" stroke-dasharray="5,3"/>
+    <line x1="220" y1="130" x2="220" y2="260" stroke="#9a7020" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="30" y="133" font-size="11" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">P*</text>
+    <text x="220" y="274" font-size="11" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Q*</text>
+    <text x="290" y="85" font-size="10" fill="#9a7020" font-family="Inter, sans-serif">MC can shift within gap</text>
+    <text x="290" y="98" font-size="10" fill="#9a7020" font-family="Inter, sans-serif">→ price stays at P*</text>
+    <text x="22" y="140" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,140)">Price</text>
+    <text x="232" y="285" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity</text>
+  </svg>
+</div>
+
+<h3>Collusion and Cartels</h3>
+<ul>
+  <li><strong>Tacit collusion</strong>: firms follow a price leader without explicit agreement — legal but anti-competitive</li>
+  <li><strong>Explicit collusion / cartel</strong>: firms formally agree to fix prices, divide markets, limit output — illegal in most countries</li>
+  <li><strong>Game theory / Prisoner's Dilemma</strong>: even if collusion is the best joint outcome, each firm has individual incentive to cheat → cartel often breaks down</li>
+</ul>
+
+<div class="box world">
+  <div class="box-label">🌍 Real World Example — Oligopoly</div>
+  <p><strong>OPEC (Organisation of Petroleum Exporting Countries):</strong> A cartel of oil-producing nations that collectively restricts output to keep oil prices above competitive levels. In 1973, OPEC cut output dramatically, quadrupling oil prices — classic cartel behaviour. However, individual members often cheat on quotas (Prisoner's Dilemma), undermining the cartel. This illustrates both the power and the instability of oligopolistic collusion.</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- UNEMPLOYMENT -->
+<!-- ============================================================ -->
+<div id="unemployment" class="unit-header green">
+  <span class="unit-num">UNIT 3.3</span>
+  <h2>Unemployment</h2>
+</div>
+
+<p>Unemployment is a key macroeconomic problem. A person is <strong>unemployed</strong> if they are of working age, willing and able to work, actively seeking employment, but currently without a job.</p>
+
+<h3>The Unemployment Rate</h3>
+<div class="formula">Unemployment Rate (%) = (Number of unemployed / Labour force) × 100</div>
+<div class="formula">Labour force = Employed + Unemployed (actively seeking work)<br/>NOT included: retired, full-time students, homemakers, discouraged workers</div>
+
+<h3>Types of Unemployment — In Detail</h3>
+<table>
+  <tr><th>Type</th><th>Cause</th><th>Duration</th><th>Solution</th></tr>
+  <tr><td><strong>Cyclical (Demand-deficient)</strong></td><td>Fall in aggregate demand (AD) → firms produce less → lay off workers. Most severe in recessions.</td><td>Medium-term (follows business cycle)</td><td>Expansionary fiscal policy (↑G, ↓tax); expansionary monetary policy (↓interest rates)</td></tr>
+  <tr><td><strong>Structural</strong></td><td>Mismatch between skills workers have and skills firms need. Caused by: deindustrialisation, automation/AI, globalisation shifting production abroad.</td><td>Long-term — hardest to fix</td><td>Retraining programmes, education reform, regional development policy</td></tr>
+  <tr><td><strong>Frictional</strong></td><td>Time taken to search for a new job when transitioning between jobs. Exists even in healthy economies.</td><td>Short-term</td><td>Improved job market information, employment agencies, reduced search friction</td></tr>
+  <tr><td><strong>Seasonal</strong></td><td>Predictable fluctuations in demand for labour by season (tourism in summer, agriculture at harvest, retail at Christmas)</td><td>Cyclical and predictable</td><td>Diversification of local economy, seasonal employment schemes</td></tr>
+  <tr><td><strong>Real-wage (Classical)</strong></td><td>Wages set above equilibrium (e.g. by minimum wage or union power) → labour supply exceeds demand → surplus of labour</td><td>Persistent as long as wage floor exists</td><td>Wage flexibility, reducing minimum wage (controversial)</td></tr>
+</table>
+
+<h3>Natural Rate of Unemployment (NRU)</h3>
+<p>The NRU (also called NAIRU — Non-Accelerating Inflation Rate of Unemployment) is the unemployment rate when the labour market is in equilibrium — only frictional and structural unemployment remain, no cyclical unemployment. The economy is said to be at "full employment" even at NRU (typically 4–6% in developed economies).</p>
+
+<h3>The Labour Market Diagram</h3>
+<div class="graph-wrap">
+  <div class="graph-title">Labour Market — Equilibrium & Real-Wage Unemployment</div>
+  <svg viewBox="0 0 500 290" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="50" y1="20" x2="50" y2="255" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="50" y1="255" x2="460" y2="255" stroke="#c8c4bc" stroke-width="1.5"/>
+    <!-- Labour supply (upward sloping) -->
+    <line x1="70" y1="225" x2="380" y2="55" stroke="#b84848" stroke-width="2.5"/>
+    <text x="383" y="53" font-size="12" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">SL</text>
+    <!-- Labour demand (downward sloping) -->
+    <line x1="70" y1="60" x2="380" y2="230" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="383" y="234" font-size="12" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">DL</text>
+    <!-- Equilibrium -->
+    <circle cx="225" cy="142" r="5" fill="#3a8858"/>
+    <line x1="50" y1="142" x2="225" y2="142" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <line x1="225" y1="142" x2="225" y2="255" stroke="#3a8858" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="35" y="145" font-size="11" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">W*</text>
+    <!-- Minimum wage above -->
+    <line x1="50" y1="95" x2="460" y2="95" stroke="#9a7020" stroke-width="2" stroke-dasharray="6,3"/>
+    <text x="463" y="99" font-size="11" fill="#9a7020" font-family="Inter, sans-serif" font-weight="600">Wmin</text>
+    <!-- Qd and Qs at min wage -->
+    <line x1="160" y1="95" x2="160" y2="255" stroke="#3a6a9a" stroke-width="1" stroke-dasharray="4,3"/>
+    <line x1="310" y1="95" x2="310" y2="255" stroke="#b84848" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="160" y="270" font-size="11" fill="#3a6a9a" text-anchor="middle" font-family="Inter, sans-serif">Ld (employed)</text>
+    <text x="310" y="270" font-size="11" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">Ls (seeking work)</text>
+    <!-- Unemployment gap -->
+    <line x1="160" y1="245" x2="310" y2="245" stroke="#b84848" stroke-width="2"/>
+    <text x="235" y="240" font-size="11" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">Unemployment</text>
+    <text x="22" y="140" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,140)">Real Wage (W)</text>
+    <text x="255" y="285" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Quantity of Labour</text>
+  </svg>
+</div>
+
+<h3>Costs of Unemployment</h3>
+<div class="two-col">
+  <div>
+    <h4>Individual Costs</h4>
+    <ul>
+      <li>Loss of income and living standards</li>
+      <li>Skills atrophy ("hysteresis" — long-term unemployed become less employable)</li>
+      <li>Mental health deterioration (stress, depression, loss of identity)</li>
+      <li>Reduced pension contributions → poverty in old age</li>
+    </ul>
+  </div>
+  <div>
+    <h4>Macroeconomic Costs</h4>
+    <ul>
+      <li>Lost output — economy operates inside PPC</li>
+      <li>Reduced tax revenues (less income tax, VAT)</li>
+      <li>Higher government spending (unemployment benefits, healthcare)</li>
+      <li>Reduced consumer spending → multiplier effects → AD falls further</li>
+      <li>Hysteresis — high unemployment becomes self-perpetuating</li>
+    </ul>
+  </div>
+</div>
+
+<div class="box world">
+  <div class="box-label">🌍 Real World Example — Unemployment</div>
+  <p><strong>Spain (2012–2014):</strong> Following the 2008 financial crisis and Eurozone sovereign debt crisis, Spain's unemployment rate reached 26.9% (2013) — over 6 million people. Youth unemployment exceeded 55%. This was primarily cyclical unemployment from a sharp fall in AD (housing market collapse, austerity measures), but with a significant structural component (skill mismatches in a formerly construction-heavy economy). The EU and IMF provided bailout funds conditioned on labour market reforms.</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- INFLATION -->
+<!-- ============================================================ -->
+<div id="inflation" class="unit-header coral">
+  <span class="unit-num">UNIT 3.3</span>
+  <h2>Inflation, CPI &amp; Deflation</h2>
+</div>
+
+<p><strong>Inflation</strong> is a sustained increase in the general price level of an economy over time. It is measured by the <strong>Consumer Price Index (CPI)</strong>, which tracks the cost of a representative basket of goods and services.</p>
+
+<h3>CPI Calculation — Full Walkthrough</h3>
+<div class="formula green">Step 1: Choose a base year and assign it CPI = 100<br/>Step 2: Calculate the cost of the same basket in the current year<br/>Step 3: CPI = (Current year basket cost / Base year basket cost) × 100<br/>Step 4: Inflation Rate = ((CPI₂ − CPI₁) / CPI₁) × 100</div>
+
+<div class="graph-wrap">
+  <div class="graph-title">CPI Worked Example</div>
+  <svg viewBox="0 0 560 200" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <!-- Table background -->
+    <rect x="20" y="20" width="520" height="160" rx="8" fill="#f8f7f4" stroke="#d8d4cc" stroke-width="1"/>
+    <!-- Header -->
+    <rect x="20" y="20" width="520" height="32" rx="8" fill="#f0ede8"/>
+    <text x="160" y="41" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" letter-spacing="0.05em">ITEM</text>
+    <text x="290" y="41" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" letter-spacing="0.05em">QTY</text>
+    <text x="380" y="41" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" letter-spacing="0.05em">BASE PRICE</text>
+    <text x="490" y="41" font-size="11" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" letter-spacing="0.05em">CURRENT PRICE</text>
+    <!-- Row 1 -->
+    <line x1="20" y1="52" x2="540" y2="52" stroke="#d8d4cc" stroke-width="1"/>
+    <text x="160" y="72" font-size="12" fill="#4a4740" text-anchor="middle" font-family="Inter, sans-serif">Bread</text>
+    <text x="290" y="72" font-size="12" fill="#4a4740" text-anchor="middle" font-family="Inter, sans-serif">10</text>
+    <text x="380" y="72" font-size="12" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">$2.00 → $200</text>
+    <text x="490" y="72" font-size="12" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">$2.50 → $250</text>
+    <!-- Row 2 -->
+    <line x1="20" y1="82" x2="540" y2="82" stroke="#d8d4cc" stroke-width="1"/>
+    <text x="160" y="102" font-size="12" fill="#4a4740" text-anchor="middle" font-family="Inter, sans-serif">Petrol (litres)</text>
+    <text x="290" y="102" font-size="12" fill="#4a4740" text-anchor="middle" font-family="Inter, sans-serif">50</text>
+    <text x="380" y="102" font-size="12" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">$1.50 → $75</text>
+    <text x="490" y="102" font-size="12" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">$1.80 → $90</text>
+    <!-- Row 3 -->
+    <line x1="20" y1="112" x2="540" y2="112" stroke="#d8d4cc" stroke-width="1"/>
+    <text x="160" y="132" font-size="12" fill="#4a4740" text-anchor="middle" font-family="Inter, sans-serif">Rent (month)</text>
+    <text x="290" y="132" font-size="12" fill="#4a4740" text-anchor="middle" font-family="Inter, sans-serif">1</text>
+    <text x="380" y="132" font-size="12" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif">$800 → $800</text>
+    <text x="490" y="132" font-size="12" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif">$900 → $900</text>
+    <!-- Total row -->
+    <line x1="20" y1="142" x2="540" y2="142" stroke="#3a3d48" stroke-width="1.5"/>
+    <text x="160" y="165" font-size="13" fill="#1a1916" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">TOTAL BASKET</text>
+    <text x="380" y="165" font-size="13" fill="#3a8858" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">$1,075</text>
+    <text x="490" y="165" font-size="13" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">$1,240</text>
+  </svg>
+</div>
+
+<div class="formula green">CPI (current) = (1240 / 1075) × 100 = 115.3<br/>Inflation Rate = ((115.3 − 100) / 100) × 100 = 15.3%</div>
+
+<h3>Causes of Inflation</h3>
+<div class="two-col">
+  <div class="mini-card">
+    <h4 style="color:#d55b5b">Demand-Pull Inflation</h4>
+    <p style="font-size:13px;color:#4a4740">Too much aggregate demand (AD) chasing too few goods. Economy at or near full capacity. "Too much money chasing too few goods." Caused by: rising consumer spending, government spending, exports, investment boom. Often seen in economic booms.</p>
+  </div>
+  <div class="mini-card">
+    <h4 style="color:#e0a84a">Cost-Push Inflation</h4>
+    <p style="font-size:13px;color:#4a4740">Rising production costs shift the aggregate supply (AS) curve leftward. Firms pass higher costs on as higher prices. Caused by: rising oil prices, wage increases above productivity growth, weakening exchange rate (imported inflation). Can cause stagflation.</p>
+  </div>
+</div>
+<div class="two-col">
+  <div class="mini-card">
+    <h4 style="color:#a07dd6">Built-In (Wage-Price Spiral)</h4>
+    <p style="font-size:13px;color:#4a4740">Workers demand higher wages to compensate for inflation → firms raise prices to cover higher wage costs → workers demand yet higher wages. A self-reinforcing cycle. Leads to entrenched inflation expectations.</p>
+  </div>
+  <div class="mini-card">
+    <h4 style="color:#5b9bd5">Monetary Inflation</h4>
+    <p style="font-size:13px;color:#4a4740">Milton Friedman: "Inflation is always and everywhere a monetary phenomenon." Excessive growth in the money supply (printing money) causes inflation. Relevant to quantitative easing debates and hyperinflation cases (Zimbabwe, Venezuela).</p>
+  </div>
+</div>
+
+<h3>Costs of Inflation</h3>
+<ul>
+  <li><strong>Erodes purchasing power</strong> — fixed incomes (pensioners, benefit recipients) hit hardest</li>
+  <li><strong>Hurts savers</strong> — real value of savings falls if nominal interest rate &lt; inflation</li>
+  <li><strong>Benefits borrowers</strong> — real value of debt falls (e.g. mortgages become cheaper in real terms)</li>
+  <li><strong>Menu costs</strong> — firms constantly update price lists, menus, systems</li>
+  <li><strong>Shoe-leather costs</strong> — people make more frequent trips to bank/cash machines to avoid holding depreciating cash</li>
+  <li><strong>Reduces international competitiveness</strong> — exports become more expensive → trade balance worsens</li>
+  <li><strong>Redistributes wealth</strong> — from creditors to debtors, from fixed-income groups to asset holders (property, equities)</li>
+  <li><strong>Investment uncertainty</strong> — unpredictable prices make long-term planning harder for firms</li>
+</ul>
+
+<h3>Disinflation vs. Deflation</h3>
+<ul>
+  <li><strong>Disinflation</strong>: the <em>rate</em> of inflation is falling — prices still rising but more slowly. E.g. inflation falls from 8% to 3%. Not the same as deflation.</li>
+  <li><strong>Deflation</strong>: the general price level is actually <em>falling</em> (negative inflation rate). Sounds good but is dangerous.</li>
+</ul>
+
+<h4>Costs of Deflation</h4>
+<ul>
+  <li><strong>Consumers delay purchases</strong> — if prices fall tomorrow, why buy today? → fall in AD → further deflation → deflationary spiral</li>
+  <li><strong>Real debt burden rises</strong> — nominal debt stays same, but real value increases → debt deflation (Fisher effect) → businesses and households cut spending to pay debts</li>
+  <li><strong>Falling profits</strong> → lower investment → higher unemployment → further AD fall</li>
+  <li><strong>Zero lower bound problem</strong> — central banks cannot cut interest rates below zero (normally), limiting their ability to stimulate economy</li>
+  <li>Japan experienced a "Lost Decade" of deflation and stagnation 1990s–2000s</li>
+</ul>
+
+<div class="box world">
+  <div class="box-label">🌍 Real World Example — Inflation</div>
+  <p><strong>UK 2022–2023:</strong> CPI inflation peaked at 11.1% in October 2022 — the highest in 41 years. Caused by: (1) energy price shock from Russia's invasion of Ukraine (cost-push); (2) post-COVID supply chain disruptions; (3) strong consumer demand recovery (demand-pull). The Bank of England raised interest rates from 0.1% (Dec 2021) to 5.25% (2023) to reduce AD and bring inflation back toward the 2% target. Classic demonstration of how central banks use monetary policy to combat inflation — but the trade-off was a slowdown in growth and housing market stress.</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- PHILLIPS CURVE -->
+<!-- ============================================================ -->
+<div id="phillips" class="unit-header blue">
+  <span class="unit-num">UNIT 3.3 PARTS 5 &amp; 8</span>
+  <h2>The Phillips Curve — Unemployment &amp; Inflation Trade-off</h2>
+</div>
+
+<p>The Phillips Curve describes the empirical relationship between unemployment and inflation. First identified by A.W. Phillips (1958) using UK data 1861–1957: when unemployment was low, wages and prices rose faster (high inflation); when unemployment was high, inflation was low.</p>
+
+<h3>Short-Run Phillips Curve (SRPC)</h3>
+<p>Shows the inverse relationship between unemployment and inflation in the short run. Policymakers face a trade-off: expanding the economy reduces unemployment but risks higher inflation; contracting reduces inflation but increases unemployment.</p>
+
+<div class="graph-row">
+  <div class="graph-wrap">
+    <div class="graph-title">Short-Run & Long-Run Phillips Curve</div>
+    <svg viewBox="0 0 340 270" width="100%" xmlns="http://www.w3.org/2000/svg">
+      <line x1="45" y1="20" x2="45" y2="240" stroke="#c8c4bc" stroke-width="1.5"/>
+      <line x1="45" y1="240" x2="310" y2="240" stroke="#c8c4bc" stroke-width="1.5"/>
+      <!-- SRPC 1 -->
+      <path d="M 65 35 Q 120 80 210 200" fill="none" stroke="#3a6a9a" stroke-width="2.5"/>
+      <text x="212" y="204" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">SRPC₁</text>
+      <!-- SRPC 2 (shifted right - stagflation) -->
+      <path d="M 100 35 Q 165 80 265 200" fill="none" stroke="#3a6a9a" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="267" y="204" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">SRPC₂</text>
+      <!-- LRPC (vertical at NRU) -->
+      <line x1="175" y1="20" x2="175" y2="240" stroke="#b84848" stroke-width="2.5" stroke-dasharray="7,4"/>
+      <text x="178" y="18" font-size="11" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">LRPC</text>
+      <!-- Points -->
+      <circle cx="100" cy="70" r="5" fill="#3a8858"/>
+      <text x="108" y="68" font-size="10" fill="#3a8858" font-family="Inter, sans-serif">A: Low U, High π</text>
+      <circle cx="165" cy="155" r="5" fill="#9a7020"/>
+      <text x="173" y="153" font-size="10" fill="#9a7020" font-family="Inter, sans-serif">B: Higher U, Lower π</text>
+      <!-- NRU label -->
+      <text x="175" y="255" font-size="11" fill="#b84848" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600">NRU</text>
+      <!-- Axis labels -->
+      <text x="22" y="130" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,130)">Inflation Rate (π%)</text>
+      <text x="177" y="262" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Unemployment Rate (%)</text>
+    </svg>
+  </div>
+  <div style="flex:1; min-width:260px; padding: 0 0 0 0.5rem;">
+    <h4>Interpreting the Diagram</h4>
+    <ul>
+      <li><strong>Moving along SRPC</strong>: expansionary policy moves from B to A (lower U, higher π); contractionary policy from A to B</li>
+      <li><strong>LRPC is vertical</strong> at the NRU: in the long run, there is no trade-off. Workers adjust expectations; any inflation above expected = workers demand higher wages → real wages restored → unemployment returns to NRU</li>
+      <li><strong>SRPC shifts RIGHT</strong> (outward) when: supply shocks increase costs (oil), inflation expectations rise, stagflation</li>
+      <li><strong>SRPC shifts LEFT</strong> when: improved technology, falling oil prices, improved inflation credibility of central bank</li>
+    </ul>
+    <h4>Adaptive Expectations (Friedman–Phelps)</h4>
+    <p style="font-size:13px;color:#4a4740">Friedman and Phelps (1968) argued the SRPC doesn't hold long-run. Workers form expectations based on past inflation. If government exploits the SRPC to reduce unemployment (expand AD), inflation rises; workers eventually demand higher nominal wages; real wages restore; unemployment returns to NRU — but now at a higher inflation rate. Attempting to hold U below NRU permanently just creates accelerating inflation.</p>
+  </div>
+</div>
+
+<h3>Stagflation — The Worst of Both Worlds</h3>
+<p>Stagflation is the simultaneous occurrence of <strong>high inflation AND high unemployment</strong> — directly contradicting the original Phillips curve. The SRPC shifts rightward (outward). First experienced widely in the 1970s following OPEC oil price shocks (cost-push inflation causing both rising prices and falling output/employment).</p>
+
+<div class="graph-wrap">
+  <div class="graph-title">Stagflation — SRPC Shifts Outward</div>
+  <svg viewBox="0 0 420 250" width="100%" xmlns="http://www.w3.org/2000/svg">
+    <line x1="45" y1="20" x2="45" y2="220" stroke="#c8c4bc" stroke-width="1.5"/>
+    <line x1="45" y1="220" x2="390" y2="220" stroke="#c8c4bc" stroke-width="1.5"/>
+    <!-- SRPC 1 (original) -->
+    <path d="M 65 35 Q 135 85 255 195" fill="none" stroke="#3a6a9a" stroke-width="2.5"/>
+    <text x="258" y="199" font-size="11" fill="#3a6a9a" font-family="Inter, sans-serif" font-weight="600">SRPC₁</text>
+    <!-- SRPC 2 (shifted right) -->
+    <path d="M 130 35 Q 210 85 340 195" fill="none" stroke="#b84848" stroke-width="2.5"/>
+    <text x="343" y="199" font-size="11" fill="#b84848" font-family="Inter, sans-serif" font-weight="600">SRPC₂</text>
+    <!-- Original point -->
+    <circle cx="135" cy="100" r="5" fill="#3a8858"/>
+    <text x="145" y="98" font-size="10" fill="#3a8858" font-family="Inter, sans-serif">A: Low π, Low U</text>
+    <!-- Stagflation point -->
+    <circle cx="240" cy="80" r="5" fill="#b84848"/>
+    <text x="250" y="78" font-size="10" fill="#b84848" font-family="Inter, sans-serif">B: High π, High U (Stagflation)</text>
+    <!-- Arrow showing shift -->
+    <path d="M 175 68 Q 210 50 240 68" fill="none" stroke="#9a7020" stroke-width="1.5" marker-end="url(#earr)"/>
+    <text x="200" y="48" font-size="11" fill="#9a7020" text-anchor="middle" font-family="Inter, sans-serif">SRPC shifts right</text>
+    <text x="22" y="120" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif" transform="rotate(-90,22,120)">Inflation (π%)</text>
+    <text x="217" y="238" font-size="12" fill="#9a9590" text-anchor="middle" font-family="Inter, sans-serif">Unemployment (%)</text>
+  </svg>
+</div>
+
+<h3>Macroeconomic Objectives — Conflicts (Unit 3.3 Part 8)</h3>
+<table>
+  <tr><th>Objective 1</th><th>Objective 2</th><th>Conflict</th><th>Example</th></tr>
+  <tr><td>Low inflation</td><td>Low unemployment</td><td>Expansionary policy reduces U but risks π rising; contractionary reduces π but raises U</td><td>UK 1980s: Thatcher fought inflation with high interest rates → unemployment rose to 12%</td></tr>
+  <tr><td>Economic growth</td><td>Low inflation</td><td>Rapid growth → AD rises → demand-pull inflation. Growth can also worsen current account (import surge)</td><td>US 2022: post-COVID boom + stimulus → inflation hit 9.1%</td></tr>
+  <tr><td>Economic growth</td><td>Environmental sustainability</td><td>GDP growth typically increases energy use, carbon emissions, resource depletion</td><td>China: rapid growth vs. severe air pollution and carbon targets</td></tr>
+  <tr><td>Low unemployment</td><td>Current account balance</td><td>Low unemployment → higher incomes → more imports → current account worsens</td><td>Germany runs persistent surpluses; high-growth countries often run deficits</td></tr>
+  <tr><td>Economic growth</td><td>Income equity</td><td>Growth benefits may accrue mainly to higher earners (capital owners, skilled workers), worsening inequality</td><td>US: real wages for bottom quintile stagnated 1970–2020 despite GDP growth</td></tr>
+</table>
+
+<div class="box exam">
+  <div class="box-label">📝 Paper 1 Essay Structure (15 marks) — Phillips Curve Trade-off</div>
+  <ul>
+    <li><strong>Intro:</strong> Define unemployment, inflation, NAIRU/NRU. State that short-run trade-off exists but long-run there is none.</li>
+    <li><strong>Body 1:</strong> Draw and explain the SRPC. Show movement along curve with policy direction. Explain mechanism (expanding AD → firms hire → U falls → wages bid up → π rises).</li>
+    <li><strong>Body 2:</strong> Draw and explain the LRPC (vertical at NRU). Explain Friedman–Phelps adaptive expectations — long-run, any attempt to exploit the SRPC just raises inflation without permanently reducing unemployment.</li>
+    <li><strong>Body 3:</strong> Stagflation — draw SRPC shifting right. 1970s oil shocks. Both π and U rise simultaneously. Policymakers face a terrible choice.</li>
+    <li><strong>Evaluation:</strong> Magnitude and direction of trade-off varies by context (open vs closed economy, labour market flexibility, credibility of central bank). Supply-side policies can reduce NRU (shift SRPC left) — the ideal policy response to stagflation.</li>
+    <li><strong>Real-world example:</strong> UK 1979–83 (contractionary policy to fight inflation); Eurozone 2010–15 (austerity raised unemployment to fight debt/inflation); US 2022–23 (Fed raised rates aggressively to fight inflation, accepting slower growth).</li>
+  </ul>
+</div>
+
+<div class="box world">
+  <div class="box-label">🌍 Real World Example — Unemployment & Inflation Trade-off</div>
+  <p><strong>United States Federal Reserve, 2022–2023:</strong> Post-pandemic recovery was accompanied by a surge in inflation — CPI hit 9.1% in June 2022. The Fed raised the federal funds rate from near-zero (0–0.25%) to 5.25–5.50% between March 2022 and July 2023 — the fastest rate-hiking cycle in 40 years. The explicit goal was to slow AD, cool the labour market, and bring inflation back toward the 2% target — a textbook use of the Phillips curve trade-off. The Fed successfully achieved a "soft landing": inflation fell to ~3% by mid-2023 while unemployment remained below 4%, defying fears of a severe recession. However, mortgage rates rose above 7%, housing became unaffordable for many — an inequitable distribution of the adjustment costs.</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- CALCULATIONS REFERENCE -->
+<!-- ============================================================ -->
+<div id="calcs" class="unit-header">
+  <span class="unit-num">PAPER 3</span>
+  <h2>All Key Calculations — Master Reference</h2>
+</div>
+
+<h3 class="amber">1. Unemployment Rate</h3>
+<div class="formula amber">Unemployment Rate (%) = (Unemployed ÷ Labour Force) × 100<br/>Labour Force = Employed + Unemployed</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example:</strong> A country has 180 million employed and 20 million unemployed.<br/>Labour force = 180 + 20 = 200 million<br/>Unemployment rate = (20 ÷ 200) × 100 = <strong>10%</strong></p>
+  <p style="margin-top:6px;"><strong>Note:</strong> The NOT-in-labour-force category includes: full-time students, retired persons, homemakers, discouraged workers (gave up looking). Do NOT include them in the denominator.</p>
+</div>
+
+<h3 class="green">2. CPI</h3>
+<div class="formula green">CPI = (Cost of basket in current year ÷ Cost of basket in base year) × 100<br/>Base year CPI is ALWAYS = 100</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example:</strong> Base year basket = $400. Current year same basket = $460.<br/>CPI = (460 ÷ 400) × 100 = <strong>115</strong><br/>This means prices are 15% higher than the base year.</p>
+</div>
+
+<h3 class="red">3. Inflation Rate</h3>
+<div class="formula red">Inflation Rate (%) = ((CPI_current − CPI_previous) ÷ CPI_previous) × 100</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example:</strong> CPI rose from 110 to 121.<br/>Inflation rate = ((121 − 110) ÷ 110) × 100 = (11 ÷ 110) × 100 = <strong>10%</strong></p>
+  <p style="margin-top:6px;"><strong>Common mistake:</strong> Don't subtract CPI values and call that the inflation rate. Always divide by the previous CPI and multiply by 100.</p>
+</div>
+
+<h3>4. Real Value (adjusting for inflation)</h3>
+<div class="formula">Real Value = Nominal Value ÷ (CPI ÷ 100)<br/>OR: Real Value = Nominal Value × (100 ÷ CPI)</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example:</strong> Nominal wage = $50,000. CPI = 125.<br/>Real wage = $50,000 ÷ (125 ÷ 100) = $50,000 ÷ 1.25 = <strong>$40,000</strong> (in base year prices)</p>
+</div>
+
+<h3>5. Consumer & Producer Surplus (Triangle Areas)</h3>
+<div class="formula">CS = ½ × Q* × (Max WTP − P*)<br/>PS = ½ × Q* × (P* − Min price accepted)<br/>Total Welfare = CS + PS</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example:</strong> Demand curve: P = 100 − 2Q. Supply curve: P = 20 + Q. Find equilibrium and calculate CS and PS.<br/>Set 100 − 2Q = 20 + Q → 80 = 3Q → Q* = 26.67; P* = 100 − 2(26.67) = 46.67<br/>Max WTP (y-intercept of D) = 100. Min price (y-intercept of S) = 20.<br/>CS = ½ × 26.67 × (100 − 46.67) = ½ × 26.67 × 53.33 = <strong>$711.1</strong><br/>PS = ½ × 26.67 × (46.67 − 20) = ½ × 26.67 × 26.67 = <strong>$355.6</strong></p>
+</div>
+
+<h3>6. Total Revenue</h3>
+<div class="formula">TR = Price (P) × Quantity (Q)</div>
+
+<h3>7. Total Profit</h3>
+<div class="formula">Economic Profit = Total Revenue − Total Cost<br/>= (P − ATC) × Q<br/>= Profit rectangle area on diagram</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example:</strong> P = $20, ATC = $15, Q = 100 units<br/>Profit = (20 − 15) × 100 = <strong>$500</strong></p>
+  <p style="margin-top:6px;"><strong>Normal profit:</strong> P = ATC → zero economic profit (but firm covers all costs including opportunity cost of capital — will stay in industry)<br/><strong>Supernormal profit:</strong> P &gt; ATC → positive economic profit → attracts new entrants<br/><strong>Loss:</strong> P &lt; ATC → negative economic profit → some firms will exit in long run</p>
+</div>
+
+<h3>8. Deadweight Loss</h3>
+<div class="formula">DWL = ½ × (Q_optimal − Q_actual) × (P_social cost − P_market)</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example (price ceiling):</strong> Equilibrium Q* = 100, ceiling reduces Qs to 70. P* = $10, supply price at 70 units = $7.<br/>DWL = ½ × (100 − 70) × (10 − 7) = ½ × 30 × 3 = <strong>$45</strong></p>
+</div>
+
+<h3>9. Price Elasticity of Demand (PED)</h3>
+<div class="formula">PED = (% change in Qd) ÷ (% change in P)<br/>= (ΔQ/Q) ÷ (ΔP/P)</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Interpretation:</strong><br/>
+  |PED| &gt; 1 = Elastic (consumers are price-sensitive; e.g. luxury goods, goods with close substitutes)<br/>
+  |PED| &lt; 1 = Inelastic (consumers not price-sensitive; e.g. necessities, addictive goods, insulin)<br/>
+  |PED| = 1 = Unit elastic<br/>
+  PED = 0 = Perfectly inelastic (vertical demand curve)<br/>
+  PED = ∞ = Perfectly elastic (horizontal demand curve — perfect competition)</p>
+  <p style="margin-top:6px;"><strong>Example:</strong> Price rises from $10 to $12 (+20%). Qd falls from 100 to 80 (−20%).<br/>PED = (−20%) ÷ (+20%) = <strong>−1</strong> (unit elastic)</p>
+</div>
+
+<h3>10. Weighted CPI (when given weights)</h3>
+<div class="formula">Weighted CPI = Σ (weight × price index for each item) ÷ Σ weights<br/>OR: Weighted price index = Σ (weight × (Pcurrent/Pbase × 100))</div>
+<div class="mini-card" style="margin-bottom:1rem;">
+  <p><strong>Example:</strong> Food (weight 0.4): base $100, current $120 → index 120. Housing (weight 0.6): base $100, current $110 → index 110.<br/>Weighted CPI = (0.4 × 120) + (0.6 × 110) = 48 + 66 = <strong>114</strong><br/>Inflation = ((114 − 100) / 100) × 100 = <strong>14%</strong></p>
+</div>
+
+<div class="box exam">
+  <div class="box-label">📝 Paper 3 Calculation Strategy</div>
+  <ul>
+    <li>Always write the formula first before substituting numbers — examiners award method marks separately from final answer marks</li>
+    <li>Show every step of working — even if your answer is wrong, correct working earns partial credit</li>
+    <li>For graph-based questions: identify the coordinates of triangle vertices from the diagram, then apply ½ × base × height</li>
+    <li>Watch units: price in $ per unit, quantity in units, surplus in $ total</li>
+    <li>For CPI questions: check if it asks for the CPI value itself or the inflation rate — they're different things</li>
+    <li>Round sensibly: 2 decimal places for CPI/inflation, whole numbers for quantities where appropriate</li>
+  </ul>
+</div>
+
+<div class="divider"></div>
+
+<div class="box key" style="margin-top:2rem;">
+  <div class="box-label">📋 Complete Diagram Checklist — Know All of These</div>
+  <div class="two-col">
+    <ul>
+      <li>Production Possibilities Curve (PPC) — concave shape, 3 point types, shift</li>
+      <li>Supply and Demand — equilibrium, shifts with D₁/D₂ notation</li>
+      <li>Consumer Surplus, Producer Surplus, DWL — shaded triangles</li>
+      <li>Price Ceiling — below equilibrium, shortage, DWL</li>
+      <li>Price Floor — above equilibrium, surplus, DWL</li>
+      <li>Negative Production Externality — MPC vs MSC, overproduction, DWL</li>
+      <li>Positive Production Externality — MPB vs MSB, underproduction, DWL</li>
+    </ul>
+    <ul>
+      <li>Perfect Competition — short run (profit rectangle) and long run (P = min ATC)</li>
+      <li>Monopoly — AR=D, MR, MC, ATC; profit rectangle, DWL, Qc comparison</li>
+      <li>Monopolistic Competition — short run profit and long run tangency</li>
+      <li>Kinked Demand Curve — oligopoly, MR gap, price rigidity</li>
+      <li>Labour Market — SL, DL, equilibrium, minimum wage surplus</li>
+      <li>Short-Run Phillips Curve — inverse relationship</li>
+      <li>Long-Run Phillips Curve — vertical at NRU</li>
+      <li>Stagflation — SRPC shifting right</li>
+    </ul>
+  </div>
+</div>
+
+</div><!-- end main -->
+</body>
+</html>
